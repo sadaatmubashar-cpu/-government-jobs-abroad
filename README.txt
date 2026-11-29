@@ -1,17 +1,25 @@
-Government Jobs Abroad — Upload Pack v27
+Government Jobs Abroad — Upload Pack v28
 =========================================
 Subdomain: jobs.toolmater.com
-Pack version: v27 (28 November 2026) — replaces v26 (v26 is LIVE
-since 27 Nov 2026). Content is v26 + daily USAJOBS feed refresh
-+ font preload CLS fix: 10 jobs, 4 roles — 3 Nurse (Danville,
-Menlo Park, Ann Arbor), 2 Transportation Security Officer
-(Rockford, Cape Girardeau), 3 Engineer (Fort Huachuca, Multiple
-Locations, Rock Island), 2 Administrative Officer (Naples, Battle
-Creek). Sab postings 25–27 Nov 2026 ki hain. Font preload link
-add kiya — Public Sans woff2 preload, CLS fix. Sitemap homepage
-lastmod + llms dates 28 Nov 2026 kar di (homepage ki feed badli
+Pack version: v28 (29 November 2026) — replaces v27 (v27 is LIVE
+since 28 Nov 2026). Content is v27 + daily USAJOBS feed refresh
++ font display=optional CLS fix: 10 jobs, 5 roles — 3 Transportation
+Security Officer (Rockford, Cape Girardeau, Columbus), 2 Nurse
+(Danville, Menlo Park), 2 Administrative Officer (Naples, Battle
+Creek), 2 IT (Springfield, National Maritime Intelligence Center),
+1 General Engineer (Fort Huachuca). Sab postings 24–27 Nov 2026 ki
+hain. Google Fonts display=swap ko display=optional kar diya (dono
+stylesheet links) — font ready na ho to fallback hi rehta hai, koi
+swap/shift nahi; font preload waisa hi hai. Sitemap homepage
+lastmod + llms dates 29 Nov 2026 kar di (homepage ki feed badli
 thi); baaki 15 URLs ki lastmod waisi hi hai. HowTo schema nahi
 hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+
+Is v28 mein kya change hua:
+- Sirf USAJOBS feed refresh + font display=optional CLS fix —
+  10 naye jobs (posted 24–27 Nov 2026), 5 roles. Design, title,
+  pages, FAQ, schema — sab kuch v27 jaisa hi hai; koi aur change
+  nahi.
 
 Is v24 mein kya change hua:
 - USAJOBS feed diverse kar di: ab 10 jobs 5 mukhtalif roles mein
