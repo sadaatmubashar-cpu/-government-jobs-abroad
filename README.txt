@@ -1,19 +1,11 @@
-Government Jobs Abroad — Upload Pack v30
+Government Jobs Abroad — Upload Pack v31
 =========================================
 Subdomain: jobs.toolmater.com
-Pack version: v30 (1 December 2026) — replaces v29 (v29 is LIVE
-since 30 Nov 2026). Content is v29 + new UK & Europe jobs section
-(NHS Jobs + EURES, 10 jobs) + daily USAJOBS feed refresh: 27 Nov
-2026 ke baad koi nayi posting nahi aayi, is liye USA feed wahi
-10 jobs hain, 5 roles — 3 Transportation Security Officer (Rockford,
-Cape Girardeau, Columbus), 2 Nurse (Danville, Menlo Park),
-2 Administrative Officer (Naples, Battle Creek), 2 IT (Springfield,
-National Maritime Intelligence Center), 1 General Engineer
-(Fort Huachuca). Sab postings 24–27 Nov 2026 ki hain. Sirf dates
-1 Dec 2026 kar di (homepage feed, sitemap homepage lastmod +
-llms dates); font display=optional CLS fix aur font preload v28
-se waisay hi hain. HowTo schema nahi hai, FAQPage schema waisi hi
-hai, JobPosting kahin nahi.
+Pack version: v31 (1 December 2026) — replaces v30 (v30 is LIVE since 1 Dec 2026). Content is v30 + new blog article 'How to Find Government Jobs Abroad: USA, UK, Canada & Europe' (9th article, /blog/how-to-find-government-jobs-abroad/) + sitemap 16→17 URLs + llms blog lists updated (eight→nine). USA feed (10 jobs, posted 24–27 Nov 2026), UK & Europe section (5 NHS + 5 EURES), design, title, pages, FAQ, schema — sab kuch v30 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+
+Is v31 mein kya change hua:
+- Naya blog article: 'How to Find Government Jobs Abroad: USA, UK, Canada & Europe' — website ko use karne ka practical guide (18 pathways, eligibility checker, daily USA/UK/Europe feeds, application guides), 1,514 words, FAQ 6 sawal. Blog index par 9 articles ho gaye (naya article pehle number par), sitemap 17 URLs, llms.txt/llms-full.txt mein blog list nine ho gayi.
+- USA feed aur UK & Europe section bilkul waisay hi hain; koi feed change nahi.
 
 Is v30 mein kya change hua:
 - Homepage par naya "Latest UK & Europe job openings" section —
@@ -123,7 +115,7 @@ Is v19 mein kya change hua:
      hai; jo fact sirf aik jagah tha, wo waisa hi raha.
 
 Baaki sab v18 jaisa: title "Government Jobs Abroad for Foreigners:
-USA, Canada, UK & EU", sitemap 16 URLs, 4 hub pages (/usa/ /canada/
+USA, Canada, UK & EU", sitemap 17 URLs, 4 hub pages (/usa/ /canada/
 /uk/ /europe/), meta keywords 0, JobPosting kahin nahi, FAQ sections
 + FAQPage schema, 10 USA jobs static HTML cards (no-script check
 pass), Quick answer block homepage ke end par, UK care-worker
@@ -137,4 +129,4 @@ Upload steps (Hostinger):
 4. Check karein: https://jobs.toolmater.com/ , /usa/ , /canada/ , /uk/ ,
    /europe/ , /blog/ , /about/ , /contact/ , /llms.txt , /sitemap.xml
 
-File count: 26 files (README.txt aur .htaccess samet).
+File count: 27 files (README.txt aur .htaccess samet).
