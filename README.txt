@@ -1,19 +1,25 @@
-Government Jobs Abroad — Upload Pack v28
+Government Jobs Abroad — Upload Pack v29
 =========================================
 Subdomain: jobs.toolmater.com
-Pack version: v28 (29 November 2026) — replaces v27 (v27 is LIVE
-since 28 Nov 2026). Content is v27 + daily USAJOBS feed refresh
-+ font display=optional CLS fix: 10 jobs, 5 roles — 3 Transportation
-Security Officer (Rockford, Cape Girardeau, Columbus), 2 Nurse
-(Danville, Menlo Park), 2 Administrative Officer (Naples, Battle
-Creek), 2 IT (Springfield, National Maritime Intelligence Center),
-1 General Engineer (Fort Huachuca). Sab postings 24–27 Nov 2026 ki
-hain. Google Fonts display=swap ko display=optional kar diya (dono
-stylesheet links) — font ready na ho to fallback hi rehta hai, koi
-swap/shift nahi; font preload waisa hi hai. Sitemap homepage
-lastmod + llms dates 29 Nov 2026 kar di (homepage ki feed badli
-thi); baaki 15 URLs ki lastmod waisi hi hai. HowTo schema nahi
-hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+Pack version: v29 (30 November 2026) — replaces v28 (v28 is LIVE
+since 29 Nov 2026). Content is v28 + daily USAJOBS feed refresh:
+27 Nov 2026 ke baad koi nayi posting nahi aayi, is liye feed wahi
+10 jobs hain, 5 roles — 3 Transportation Security Officer (Rockford,
+Cape Girardeau, Columbus), 2 Nurse (Danville, Menlo Park),
+2 Administrative Officer (Naples, Battle Creek), 2 IT (Springfield,
+National Maritime Intelligence Center), 1 General Engineer
+(Fort Huachuca). Sab postings 24–27 Nov 2026 ki hain. Sirf dates
+30 Nov 2026 kar di (homepage feed, sitemap homepage lastmod +
+llms dates); font display=optional CLS fix aur font preload v28
+se waisay hi hain. HowTo schema nahi hai, FAQPage schema waisi hi
+hai, JobPosting kahin nahi.
+
+Is v29 mein kya change hua:
+- Sirf USAJOBS feed refresh (dates) — 27 Nov 2026 ke baad koi nayi
+  posting nahi aayi, is liye wahi 10 jobs (posted 24–27 Nov 2026),
+  5 roles. Sirf 'Last updated' / lastmod dates 30 Nov 2026 kar di.
+  Design, title, pages, FAQ, schema — sab kuch v28 jaisa hi hai;
+  koi aur change nahi.
 
 Is v28 mein kya change hua:
 - Sirf USAJOBS feed refresh + font display=optional CLS fix —
