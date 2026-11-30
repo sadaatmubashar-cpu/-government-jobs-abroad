@@ -1,18 +1,32 @@
-Government Jobs Abroad — Upload Pack v29
+Government Jobs Abroad — Upload Pack v30
 =========================================
 Subdomain: jobs.toolmater.com
-Pack version: v29 (30 November 2026) — replaces v28 (v28 is LIVE
-since 29 Nov 2026). Content is v28 + daily USAJOBS feed refresh:
-27 Nov 2026 ke baad koi nayi posting nahi aayi, is liye feed wahi
+Pack version: v30 (1 December 2026) — replaces v29 (v29 is LIVE
+since 30 Nov 2026). Content is v29 + new UK & Europe jobs section
+(NHS Jobs + EURES, 10 jobs) + daily USAJOBS feed refresh: 27 Nov
+2026 ke baad koi nayi posting nahi aayi, is liye USA feed wahi
 10 jobs hain, 5 roles — 3 Transportation Security Officer (Rockford,
 Cape Girardeau, Columbus), 2 Nurse (Danville, Menlo Park),
 2 Administrative Officer (Naples, Battle Creek), 2 IT (Springfield,
 National Maritime Intelligence Center), 1 General Engineer
 (Fort Huachuca). Sab postings 24–27 Nov 2026 ki hain. Sirf dates
-30 Nov 2026 kar di (homepage feed, sitemap homepage lastmod +
+1 Dec 2026 kar di (homepage feed, sitemap homepage lastmod +
 llms dates); font display=optional CLS fix aur font preload v28
 se waisay hi hain. HowTo schema nahi hai, FAQPage schema waisi hi
 hai, JobPosting kahin nahi.
+
+Is v30 mein kya change hua:
+- Homepage par naya "Latest UK & Europe job openings" section —
+  5 NHS Jobs (UK) + 5 EURES (Europe) jobs, wahi cards jaisay USA
+  feed ke hain; har card mein sirf title, employer, location,
+  posted/closing date aur portal ka link (target _blank). Poori
+  job descriptions copy nahi ki. llms.txt aur llms-full.txt mein
+  bhi naya "Latest UK & Europe jobs" section hai.
+- USAJOBS feed refresh (dates) — 27 Nov 2026 ke baad koi nayi
+  posting nahi aayi, is liye wahi 10 jobs (posted 24–27 Nov 2026),
+  5 roles. Sirf 'Last updated' / lastmod dates 1 Dec 2026 kar di.
+  Design, title, pages, FAQ, schema — sab kuch v29 jaisa hi hai;
+  koi aur change nahi.
 
 Is v29 mein kya change hua:
 - Sirf USAJOBS feed refresh (dates) — 27 Nov 2026 ke baad koi nayi
