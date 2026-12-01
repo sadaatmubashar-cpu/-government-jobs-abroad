@@ -1,7 +1,11 @@
-Government Jobs Abroad — Upload Pack v31
+Government Jobs Abroad — Upload Pack v33
 =========================================
 Subdomain: jobs.toolmater.com
-Pack version: v31 (1 December 2026) — replaces v30 (v30 is LIVE since 1 Dec 2026). Content is v30 + new blog article 'How to Find Government Jobs Abroad: USA, UK, Canada & Europe' (9th article, /blog/how-to-find-government-jobs-abroad/) + sitemap 16→17 URLs + llms blog lists updated (eight→nine). USA feed (10 jobs, posted 24–27 Nov 2026), UK & Europe section (5 NHS + 5 EURES), design, title, pages, FAQ, schema — sab kuch v30 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+Pack version: v33 (1 December 2026) — replaces v32 (v32 is LIVE since 1 Dec 2026). Content is v32 + fresh USAJOBS feed (10 jobs, posted 27–30 Nov 2026: 3 TSO, 2 nurse, 2 IT, 2 admin, 1 engineer). UK & Europe section (5 NHS + 5 EURES), design, title, pages, FAQ, schema — sab kuch v32 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+
+Is v33 mein kya change hua:
+- Daily USAJOBS feed refresh: 10 fresh jobs (posted 27–30 Nov 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT Specialist, 2 Administrative Officer, 1 Civil Engineer. EMBEDDED_FEED, assets/jobs.json, static job cards aur llms.txt/llms-full.txt LATEST-USA-JOBS section — chaaron jagah same 10 jobs.
+- UK & Europe section (5 NHS + 5 EURES) bilkul waisa hi hai; sitemap 17 URLs, dates 1 December 2026 — koi aur change nahi.
 
 Is v31 mein kya change hua:
 - Naya blog article: 'How to Find Government Jobs Abroad: USA, UK, Canada & Europe' — website ko use karne ka practical guide (18 pathways, eligibility checker, daily USA/UK/Europe feeds, application guides), 1,514 words, FAQ 6 sawal. Blog index par 9 articles ho gaye (naya article pehle number par), sitemap 17 URLs, llms.txt/llms-full.txt mein blog list nine ho gayi.

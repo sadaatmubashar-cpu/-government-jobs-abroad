@@ -2,10 +2,66 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-03",
+      "location": "Palo Alto, California",
+      "title": "Clinical Command Center- Nurse Manager",
+      "url": "https://www.usajobs.gov/job/894591200"
+    },
+    {
+      "agency": "Deputy Assistant Secretary for Information and Technology",
       "closingDate": "2026-12-07",
-      "location": "Danville, Illinois",
-      "title": "Registered Nurse - Nurse Manager",
-      "url": "https://www.usajobs.gov/job/894447900"
+      "location": "Location Negotiable After Selection",
+      "title": "It Specialist (Sysanalys)",
+      "url": "https://www.usajobs.gov/job/894566200"
+    },
+    {
+      "agency": "U.S. Fish and Wildlife Service",
+      "closingDate": "2026-12-09",
+      "location": "Underwood, Washington",
+      "title": "Administrative Officer",
+      "url": "https://www.usajobs.gov/job/894516100"
+    },
+    {
+      "agency": "Bureau of Prisons/Federal Prison System",
+      "closingDate": "2026-12-07",
+      "location": "Washington, District of Columbia",
+      "title": "Administrative Officer (Administrative Officer)",
+      "url": "https://www.usajobs.gov/job/894560800"
+    },
+    {
+      "agency": "Veterans Affairs, Inspector General",
+      "closingDate": "2026-12-10",
+      "location": "Multiple Locations",
+      "title": "IT Specialist (ENTARCH)",
+      "url": "https://www.usajobs.gov/job/894504400"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2026-12-14",
+      "location": "Omaha, Nebraska",
+      "title": "Civil Engineer",
+      "url": "https://www.usajobs.gov/job/894500800"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2026-12-28",
+      "location": "Omaha, Nebraska",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871922400"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2026-12-28",
+      "location": "Lincoln, Nebraska",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871919200"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2026-12-28",
+      "location": "Scottsbluff, Nebraska",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871897900"
     },
     {
       "agency": "Veterans Health Administration",
@@ -13,65 +69,9 @@
       "location": "Menlo Park, California",
       "title": "RN, Assistant Nurse Manager - Mental Health Trauma Recovery Service",
       "url": "https://www.usajobs.gov/job/894443800"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-24",
-      "location": "Rockford, Illinois",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/868848300"
-    },
-    {
-      "agency": "Department of War Education Activity",
-      "closingDate": "2026-12-01",
-      "location": "Naples, Italy",
-      "title": "Administrative Officer",
-      "url": "https://www.usajobs.gov/job/894302300"
-    },
-    {
-      "agency": "U.S. Army Cyber Command",
-      "closingDate": "2026-12-07",
-      "location": "Fort Huachuca, Arizona",
-      "title": "General Engineer",
-      "url": "https://www.usajobs.gov/job/894013500"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-20",
-      "location": "Cape Girardeau, Missouri",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/868468200"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-03",
-      "location": "Battle Creek, Michigan",
-      "title": "Administrative Officer",
-      "url": "https://www.usajobs.gov/job/894306100"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-02",
-      "location": "Springfield, Virginia",
-      "title": "IT Cyber Security Specialist",
-      "url": "https://www.usajobs.gov/job/894157300"
-    },
-    {
-      "agency": "Naval Intelligence Activity",
-      "closingDate": "2026-12-02",
-      "location": "National Maritime Intelligence Center, Maryland",
-      "title": "INFORMATION TECHNOLOGY SPECIALIST (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/894172700"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-22",
-      "location": "Columbus, Ohio",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/853169700"
     }
   ],
-  "lastUpdated": "2026-11-30T09:36:00+05:00",
+  "lastUpdated": "2026-12-01T09:36:00+05:00",
   "portal": "https://www.usajobs.gov/",
-  "source": "USAJOBS.gov \u2014 official US federal jobs portal"
+  "source": "USAJOBS.gov — official US federal jobs portal"
 }
