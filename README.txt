@@ -1,7 +1,12 @@
-Government Jobs Abroad — Upload Pack v34
+Government Jobs Abroad — Upload Pack v35
 ========================================
 Subdomain: jobs.toolmater.com
-Pack version: v34 (1 December 2026) — replaces v33 (v33 is LIVE since 1 Dec 2026). Content is v33 + UK & Europe jobs refresh (newest 5 NHS + 5 EURES). USA feed, design, title, pages, FAQ, schema — sab kuch v33 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+Pack version: v35 (2 December 2026) — replaces v34 (v34 is LIVE since 1 Dec 2026). Content is v34 + daily USAJOBS feed refresh (10 fresh jobs). UK & Europe section, design, title, pages, FAQ, schema — sab kuch v34 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+
+Is v35 mein kya change hua:
+- Daily USAJOBS feed refresh: 10 fresh jobs (posted 30 Nov–1 Dec 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT Specialist, 2 Administrative Officer, 1 Healthcare Engineer. EMBEDDED_FEED, assets/jobs.json, static job cards aur llms.txt/llms-full.txt LATEST-USA-JOBS section — chaaron jagah same 10 jobs.
+- UK & Europe section (5 NHS + 5 EURES, posted 23–30 Nov 2026) bilkul waisa hi hai; sitemap 17 URLs, homepage lastmod 2 December 2026 — koi aur change nahi.
+
 
 Is v34 mein kya change hua:
 - Daily NHS Jobs + EURES monitor refresh: homepage "Latest UK & Europe job openings" section updated to the newest 5 NHS (all posted 30 Nov 2026: Specialty Doctor in Emergency Medicine, Locally Employed Doctor in Gastroenterology, Locum Immunology & Allergy Consultant, Consultant Gastroenterologist, Intensive Care Unit Consultant) + newest 5 EURES (2x home-care nurse 29 Nov, NURSE Malta 27 Nov, Cheops Data Engineer 25 Nov, Smals .NET Application Architect 23 Nov). llms.txt/llms-full.txt LATEST-UK-EUROPE-JOBS section — same 10 jobs.
