@@ -1,7 +1,8 @@
-Government Jobs Abroad — Upload Pack v35
+Government Jobs Abroad — Upload Pack v36
 ========================================
 Subdomain: jobs.toolmater.com
-Pack version: v35 (2 December 2026) — replaces v34 (v34 is LIVE since 1 Dec 2026). Content is v34 + daily USAJOBS feed refresh (10 fresh jobs). UK & Europe section, design, title, pages, FAQ, schema — sab kuch v34 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+Pack version: v36 (2 December 2026) — replaces v35. Daily NHS Jobs + EURES monitor refresh: homepage "Latest UK & Europe job openings" section updated to the newest 5 NHS (all posted 1 Dec 2026) + newest 5 EURES (unchanged from v35). USA feed, design, title, pages, FAQ, schema — sab kuch v35 jaisa hi hai; koi aur change nahi. HowTo schema nahi hai, FAQPage schema waisi hi hai, JobPosting kahin nahi.
+
 
 Is v35 mein kya change hua:
 - Daily USAJOBS feed refresh: 10 fresh jobs (posted 30 Nov–1 Dec 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT Specialist, 2 Administrative Officer, 1 Healthcare Engineer. EMBEDDED_FEED, assets/jobs.json, static job cards aur llms.txt/llms-full.txt LATEST-USA-JOBS section — chaaron jagah same 10 jobs.
