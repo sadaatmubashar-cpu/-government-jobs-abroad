@@ -1,25 +1,39 @@
 {
   "jobs": [
     {
-      "agency": "Deputy Assistant Secretary for Information and Technology",
-      "closingDate": "2026-12-03",
-      "location": "Austin, Texas",
-      "title": "Supervisory IT Specialist",
-      "url": "https://www.usajobs.gov/job/894640800"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-14",
+      "location": "Milwaukee, Wisconsin",
+      "title": "Registered Nurse (RN)- Vascular Access",
+      "url": "https://www.usajobs.gov/job/895018200"
     },
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-11",
-      "location": "Iron Mountain, Michigan",
-      "title": "Registered Nurse (RN) - Primary Care",
-      "url": "https://www.usajobs.gov/job/894719100"
+      "closingDate": "2026-12-14",
+      "location": "Effingham, Illinois",
+      "title": "Nurse",
+      "url": "https://www.usajobs.gov/job/895014300"
     },
     {
-      "agency": "Indian Health Service",
-      "closingDate": "2026-12-11",
-      "location": "Whiteriver, Arizona",
-      "title": "Nurse",
-      "url": "https://www.usajobs.gov/job/894813000"
+      "agency": "Administrative Office of the U.S. Courts",
+      "closingDate": "2026-12-16",
+      "location": "Washington, District of Columbia",
+      "title": "Human Resources Specialist",
+      "url": "https://www.usajobs.gov/job/893135100"
+    },
+    {
+      "agency": "Naval Sea Systems Command",
+      "closingDate": "2026-12-16",
+      "location": "Moorestown, New Jersey",
+      "title": "GENRAL ENGINEER",
+      "url": "https://www.usajobs.gov/job/894857000"
+    },
+    {
+      "agency": "United States Army Installation Management Command",
+      "closingDate": "2026-12-16",
+      "location": "Carlisle Barracks, Pennsylvania",
+      "title": "Administrative Assistant NF-2",
+      "url": "https://www.usajobs.gov/job/894856300"
     },
     {
       "agency": "Deputy Assistant Secretary for Information and Technology",
@@ -29,32 +43,18 @@
       "url": "https://www.usajobs.gov/job/894732900"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-09",
-      "location": "Chillicothe, Ohio",
-      "title": "Healthcare Engineer",
-      "url": "https://www.usajobs.gov/job/894781200"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-09",
-      "location": "Fargo, North Dakota",
-      "title": "Administrative Officer - Primary Care Service Line",
-      "url": "https://www.usajobs.gov/job/894699400"
-    },
-    {
-      "agency": "Air Force Materiel Command",
-      "closingDate": "2026-12-04",
-      "location": "Hill AFB, Utah",
-      "title": "ADMINISTRATIVE OFFICER",
-      "url": "https://www.usajobs.gov/job/894686200"
+      "agency": "Deputy Assistant Secretary for Information and Technology",
+      "closingDate": "2026-12-07",
+      "location": "Location Negotiable After Selection",
+      "title": "Supervisory IT Specialist (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/894669500"
     },
     {
       "agency": "Transportation Security Administration",
       "closingDate": "2026-12-28",
-      "location": "Scottsbluff, Nebraska",
+      "location": "Omaha, Nebraska",
       "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871897900"
+      "url": "https://www.usajobs.gov/job/871922400"
     },
     {
       "agency": "Transportation Security Administration",
@@ -66,9 +66,9 @@
     {
       "agency": "Transportation Security Administration",
       "closingDate": "2026-12-28",
-      "location": "Omaha, Nebraska",
+      "location": "Scottsbluff, Nebraska",
       "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871922400"
+      "url": "https://www.usajobs.gov/job/871897900"
     }
   ]
 }
