@@ -2,45 +2,52 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-14",
-      "location": "Milwaukee, Wisconsin",
-      "title": "Registered Nurse (RN)- Vascular Access",
-      "url": "https://www.usajobs.gov/job/895018200"
+      "closingDate": "2026-12-08",
+      "location": "Long Beach, California",
+      "title": "Registered Nurse-Clinical Nurse Educator",
+      "url": "https://www.usajobs.gov/job/895195600"
     },
     {
       "agency": "Veterans Health Administration",
       "closingDate": "2026-12-14",
-      "location": "Effingham, Illinois",
-      "title": "Nurse",
-      "url": "https://www.usajobs.gov/job/895014300"
+      "location": "Omaha, Nebraska",
+      "title": "Registered Nurse- Clinical Nurse Educator",
+      "url": "https://www.usajobs.gov/job/895077100"
     },
     {
-      "agency": "Administrative Office of the U.S. Courts",
-      "closingDate": "2026-12-16",
-      "location": "Washington, District of Columbia",
-      "title": "Human Resources Specialist",
-      "url": "https://www.usajobs.gov/job/893135100"
+      "agency": "Federal Emergency Management Agency",
+      "closingDate": "2026-12-10",
+      "location": "Chicago, Illinois",
+      "title": "Civil Engineer",
+      "url": "https://www.usajobs.gov/job/895065700"
     },
     {
-      "agency": "Naval Sea Systems Command",
-      "closingDate": "2026-12-16",
-      "location": "Moorestown, New Jersey",
-      "title": "GENRAL ENGINEER",
-      "url": "https://www.usajobs.gov/job/894857000"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-14",
+      "location": "Cleveland, Ohio",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/895046400"
     },
     {
-      "agency": "United States Army Installation Management Command",
-      "closingDate": "2026-12-16",
-      "location": "Carlisle Barracks, Pennsylvania",
-      "title": "Administrative Assistant NF-2",
-      "url": "https://www.usajobs.gov/job/894856300"
+      "agency": "Transportation Security Administration",
+      "closingDate": "2026-12-30",
+      "location": "Savoy, Illinois",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/872927300"
     },
     {
-      "agency": "Deputy Assistant Secretary for Information and Technology",
-      "closingDate": "2026-12-03",
-      "location": "Austin, Texas",
-      "title": "IT Specialist",
-      "url": "https://www.usajobs.gov/job/894732900"
+      "agency": "Centers for Medicare & Medicaid Services",
+      "closingDate": "2026-12-11",
+      "location": "Multiple Locations",
+      "title": "IT Cybersecurity Specialist (Security)",
+      "url": "https://www.usajobs.gov/job/894825000"
+    },
+    {
+      "agency": "National Institutes of Health",
+      "closingDate": "2026-12-07",
+      "location": "Multiple Locations",
+      "title": "Administrative Laboratory Manager",
+      "url": "https://www.usajobs.gov/job/893648100"
     },
     {
       "agency": "Deputy Assistant Secretary for Information and Technology",
@@ -62,13 +69,6 @@
       "location": "Lincoln, Nebraska",
       "title": "Transportation Security Officer",
       "url": "https://www.usajobs.gov/job/871919200"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-28",
-      "location": "Scottsbluff, Nebraska",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871897900"
     }
   ]
 }
