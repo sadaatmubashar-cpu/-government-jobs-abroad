@@ -1,8 +1,12 @@
-Government Jobs Abroad — Upload Pack v40
+Government Jobs Abroad — Upload Pack v41
 ========================================
 Subdomain: jobs.toolmater.com
-Pack version: v40 (4 December 2026) — replaces v39. Daily NHS Jobs + EURES monitor refresh: homepage "Latest UK & Europe job openings" updated to the newest 5 NHS (all posted 3 Dec 2026) + newest 5 EURES (2 Swedish operating-room nurses posted 4 Dec 2026, 2 Belgian home-care nurses 29 Nov, NURSE Malta 27 Nov). USA feed bilkul waisa hi hai (10 jobs, posted 30 Nov–3 Dec 2026); sitemap 17 URLs, homepage lastmod 4 December 2026 — koi aur change nahi.
+Pack version: v41 (5 December 2026) — replaces v40. Daily USAJOBS feed refresh: 10 fresh jobs (posted 30 Nov–4 Dec 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT, 2 admin, 1 engineer; UK & Europe section unchanged; sitemap 17 URLs, homepage lastmod 5 December 2026 — koi aur change nahi.
 
+
+Is v41 mein kya change hua:
+- Daily USAJOBS feed refresh: 10 fresh jobs (posted 30 Nov–4 Dec 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT, 2 admin, 1 engineer. EMBEDDED_FEED, assets/jobs.json, static job cards aur llms.txt/llms-full.txt LATEST-USA-JOBS section — chaaron jagah same 10 jobs.
+- UK & Europe section (5 NHS + 5 EURES, posted 23 Nov–4 Dec 2026) bilkul waisa hi hai; sitemap 17 URLs, homepage lastmod 5 December 2026 — koi aur change nahi.
 
 Is v40 mein kya change hua:
 - Daily NHS Jobs + EURES monitor refresh: homepage "Latest UK & Europe job openings" section updated to the newest 5 NHS (all posted 3 Dec 2026: Bank Endoscopy Practitioner, Practice Nurse ×2, Registered Nurse (RGN) - Care Home, Night Nurse (RGN)) + newest 5 EURES (2x Swedish operating-room nurse 4 Dec 2026, 2x home-care nurse 29 Nov, NURSE Malta 27 Nov). llms.txt/llms-full.txt LATEST-UK-EUROPE-JOBS section — same 10 jobs.
