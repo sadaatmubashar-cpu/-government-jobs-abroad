@@ -1,34 +1,6 @@
 {
   "jobs": [
     {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-31",
-      "location": "Grand Rapids, Michigan",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/872936500"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2026-12-21",
-      "location": "Israel, Israel",
-      "title": "Supervisory Architect/Civil Engineer/Mechanical Engineer/Electrical Engineer",
-      "url": "https://www.usajobs.gov/job/894847600"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-14",
-      "location": "Columbia, South Carolina",
-      "title": "Registered Nurse Infection Control",
-      "url": "https://www.usajobs.gov/job/858513400"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-10",
-      "location": "Biloxi, Mississippi",
-      "title": "Registered Nurse - Outpatient Staff Nurse",
-      "url": "https://www.usajobs.gov/job/895275900"
-    },
-    {
       "agency": "Veterans Health Administration",
       "closingDate": "2026-12-07",
       "location": "Seattle, Washington",
@@ -36,11 +8,39 @@
       "url": "https://www.usajobs.gov/job/895439400"
     },
     {
+      "agency": "U.S. Marine Corps",
+      "closingDate": "2027-01-04",
+      "location": "Quantico, Virginia",
+      "title": "GENERAL ENGINEER",
+      "url": "https://www.usajobs.gov/job/895416900"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-09",
+      "location": "Durham, North Carolina",
+      "title": "RN - Nurse Manager (Acute Care)",
+      "url": "https://www.usajobs.gov/job/895410900"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-14",
+      "location": "Bath, New York",
+      "title": "Registered Nurse - Nurse Manager (Domiciliary)",
+      "url": "https://www.usajobs.gov/job/895352400"
+    },
+    {
       "agency": "Veterans Health Administration",
       "closingDate": "2026-12-11",
       "location": "Albuquerque, New Mexico",
       "title": "Administrative Assistant",
       "url": "https://www.usajobs.gov/job/895269800"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2026-12-31",
+      "location": "Grand Rapids, Michigan",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/872936500"
     },
     {
       "agency": "Transportation Security Administration",
@@ -66,9 +66,9 @@
     {
       "agency": "Transportation Security Administration",
       "closingDate": "2026-12-28",
-      "location": "Scottsbluff, Nebraska",
+      "location": "Omaha, Nebraska",
       "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871897900"
+      "url": "https://www.usajobs.gov/job/871922400"
     }
   ]
 }
