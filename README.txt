@@ -1,6 +1,6 @@
-Government Jobs Abroad — Upload Pack v47
+Government Jobs Abroad — Upload Pack v48
 ========================================
-Pack version: v47 (8 December 2026) — replaces v46. Daily USAJOBS feed refresh: 10 fresh jobs (posted 4–7 December 2026) — 3 IT, 2 Transportation Security Officer, 1 nurse, 1 administrative, 1 engineer, 2 other (Equipment Manager, Aircraft Electrician); UK & Europe section unchanged; font display=optional CLS fix carried over from v28; sitemap 17 URLs, homepage lastmod 8 December 2026 — koi aur change nahi.
+Pack version: v48 (8 December 2026) — replaces v47. Daily UK & Europe jobs refresh: 13 new NHS jobs (6 posted 8 Dec 2026, 7 posted 7 Dec 2026); no new EURES jobs today; homepage section now newest 5 NHS + 5 EURES; USA feed unchanged; sitemap 17 URLs, homepage lastmod 8 December 2026 — koi aur change nahi.
 
 Government Jobs Abroad — Upload Pack v46
 ========================================
