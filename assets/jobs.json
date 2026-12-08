@@ -1,18 +1,67 @@
 {
   "jobs": [
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-07",
-      "location": "Seattle, Washington",
-      "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/895439400"
+      "agency": "Space Systems Command",
+      "closingDate": "2026-12-14",
+      "location": "Peterson AFB, Colorado",
+      "title": "Equipment Manager, MD31",
+      "url": "https://www.usajobs.gov/job/866556200"
     },
     {
-      "agency": "U.S. Marine Corps",
+      "agency": "Federal Emergency Management Agency",
+      "closingDate": "2026-12-17",
+      "location": "Chicago, Illinois",
+      "title": "IT Specialist",
+      "url": "https://www.usajobs.gov/job/895521100"
+    },
+    {
+      "agency": "National Nuclear Security Administration",
+      "closingDate": "2026-12-16",
+      "location": "Oak Ridge, Tennessee",
+      "title": "General Engineer",
+      "url": "https://www.usajobs.gov/job/895500600"
+    },
+    {
+      "agency": "John Glenn Research Center at Lewis Field",
+      "closingDate": "2026-12-11",
+      "location": "Cleveland, Ohio",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/895461300"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-02-01",
+      "location": "Mosinee, Wisconsin",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/873371700"
+    },
+    {
+      "agency": "Transportation Security Administration",
       "closingDate": "2027-01-04",
-      "location": "Quantico, Virginia",
-      "title": "GENERAL ENGINEER",
-      "url": "https://www.usajobs.gov/job/895416900"
+      "location": "Albany, New York",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/860895600"
+    },
+    {
+      "agency": "Air National Guard Units",
+      "closingDate": "2027-08-31",
+      "location": "Kelly AFB, Texas",
+      "title": "AIRCRAFT ELECTRICIAN (Title 32)",
+      "url": "https://www.usajobs.gov/job/826299600"
+    },
+    {
+      "agency": "Defense Finance and Accounting Service",
+      "closingDate": "2026-12-21",
+      "location": "Multiple Locations",
+      "title": "IT CYBERSECURITY SPECIALIST (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/895355300"
+    },
+    {
+      "agency": "Defense Finance and Accounting Service",
+      "closingDate": "2026-12-22",
+      "location": "Multiple Locations",
+      "title": "IT SPECIALIST (APPSW)",
+      "url": "https://www.usajobs.gov/job/895353700"
     },
     {
       "agency": "Veterans Health Administration",
@@ -20,55 +69,9 @@
       "location": "Durham, North Carolina",
       "title": "RN - Nurse Manager (Acute Care)",
       "url": "https://www.usajobs.gov/job/895410900"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-14",
-      "location": "Bath, New York",
-      "title": "Registered Nurse - Nurse Manager (Domiciliary)",
-      "url": "https://www.usajobs.gov/job/895352400"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-11",
-      "location": "Albuquerque, New Mexico",
-      "title": "Administrative Assistant",
-      "url": "https://www.usajobs.gov/job/895269800"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-31",
-      "location": "Grand Rapids, Michigan",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/872936500"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-30",
-      "location": "Savoy, Illinois",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/872927300"
-    },
-    {
-      "agency": "Bonneville Power Administration",
-      "closingDate": "2026-12-12",
-      "location": "Vancouver, Washington",
-      "title": "IT Specialist",
-      "url": "https://www.usajobs.gov/job/894993900"
-    },
-    {
-      "agency": "Defense Information Systems Agency",
-      "closingDate": "2026-12-10",
-      "location": "Fort Meade, Maryland",
-      "title": "IT SPECIALIST (ENTERPRISE ARCHITECTURE)",
-      "url": "https://www.usajobs.gov/job/894690000"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2026-12-28",
-      "location": "Omaha, Nebraska",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871922400"
     }
-  ]
+  ],
+  "lastUpdated": "2026-12-08T09:36:00+05:00",
+  "portal": "https://www.usajobs.gov/",
+  "source": "USAJOBS.gov \u2014 official US federal jobs portal"
 }
