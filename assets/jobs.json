@@ -1,18 +1,46 @@
 {
   "jobs": [
     {
-      "agency": "U.S. Marine Corps",
-      "closingDate": "2026-12-29",
-      "location": "Quantico, Virginia",
-      "title": "ADMINISTRATIVE PROGRAM MANAGER NF4",
-      "url": "https://www.usajobs.gov/job/895786600"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-21",
+      "location": "Milwaukee, Wisconsin",
+      "title": "Registered Nurse (RN)- Inpatient",
+      "url": "https://www.usajobs.gov/job/895950300"
     },
     {
-      "agency": "United States Space Force Forces",
-      "closingDate": "2026-12-22",
-      "location": "Colorado Springs, Colorado",
-      "title": "Cost Analysis Branch Chief, SSDP",
-      "url": "https://www.usajobs.gov/job/871411800"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-16",
+      "location": "Fargo, North Dakota",
+      "title": "Administrative Officer-Specialty Care Integrated Clinical Community Service Line",
+      "url": "https://www.usajobs.gov/job/895851100"
+    },
+    {
+      "agency": "U.S. Coast Guard",
+      "closingDate": "2026-12-18",
+      "location": "Birmingham, Alabama",
+      "title": "Mechanical Engineer",
+      "url": "https://www.usajobs.gov/job/895855700"
+    },
+    {
+      "agency": "Administrative Office of the U.S. Courts",
+      "closingDate": "2026-12-23",
+      "location": "Washington, District of Columbia",
+      "title": "Information Technology Specialist (Security)",
+      "url": "https://www.usajobs.gov/job/895768600"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2026-12-15",
+      "location": "Bonneville, Oregon",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/895770000"
+    },
+    {
+      "agency": "United States Fleet Forces Command",
+      "closingDate": "2026-12-15",
+      "location": "Fort Gordon, Georgia",
+      "title": "ADMINISTRATIVE SPECIALIST",
+      "url": "https://www.usajobs.gov/job/895831000"
     },
     {
       "agency": "Deputy Assistant Secretary for Information and Technology",
@@ -20,20 +48,6 @@
       "location": "Location Negotiable After Selection",
       "title": "Information Technology Specialist",
       "url": "https://www.usajobs.gov/job/895715200"
-    },
-    {
-      "agency": "U.S. Coast Guard",
-      "closingDate": "2026-12-20",
-      "location": "Alameda, California",
-      "title": "Mechanical Engineer",
-      "url": "https://www.usajobs.gov/job/895694200"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-18",
-      "location": "Little Rock, Arkansas",
-      "title": "Registered Nurse - Assistant Nurse Manager",
-      "url": "https://www.usajobs.gov/job/895661200"
     },
     {
       "agency": "Transportation Security Administration",
@@ -50,25 +64,11 @@
       "url": "https://www.usajobs.gov/job/862274400"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-18",
-      "location": "Syracuse, New York",
-      "title": "Nurse",
-      "url": "https://www.usajobs.gov/job/895572300"
-    },
-    {
-      "agency": "Defense Finance and Accounting Service",
-      "closingDate": "2026-12-21",
-      "location": "Multiple Locations",
-      "title": "IT CYBERSECURITY SPECIALIST (ENTARCH)",
-      "url": "https://www.usajobs.gov/job/895572500"
-    },
-    {
-      "agency": "Defense Finance and Accounting Service",
-      "closingDate": "2026-12-21",
-      "location": "Multiple Locations",
-      "title": "IT CYBERSECURITY SPECIALIST (APPSW/INFOSEC)",
-      "url": "https://www.usajobs.gov/job/895529900"
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-02-01",
+      "location": "Mosinee, Wisconsin",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/873371700"
     }
   ]
 }
