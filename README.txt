@@ -1,6 +1,6 @@
-Government Jobs Abroad — Upload Pack v51
+Government Jobs Abroad — Upload Pack v52
 ========================================
-Pack version: v51 (10 December 2026) — replaces v50. Daily USAJOBS feed refresh: 10 fresh jobs (posted 7–9 December 2026) — 3 Transportation Security Officer, 2 nurse, 2 information technology, 2 administrative, 1 engineer; UK & Europe section unchanged; font display=optional CLS fix carried over from v28; sitemap 17 URLs, homepage lastmod 10 December 2026.
+Pack version: v52 (10 December 2026) — replaces v51. UK & Europe jobs refresh: 5 new NHS jobs (1 posted 10 Dec 2026, 4 posted 9 Dec 2026 — Clinical Research Fellow, Locally Employed Doctor in Emergency Medicine, Registered Nurse - HMP Frankland, 2× Clinical Fellow in Endoscopy); EURES unchanged (2 new Slovak carer vacancies, creationDate 19 Oct 2026, older than the current top 5); USA feed unchanged from v51 (refreshed this morning, lastUpdated 2026-12-10T09:36:00+05:00); sitemap 17 URLs, homepage lastmod 10 December 2026.
 
 Government Jobs Abroad — Upload Pack v46
 ========================================
