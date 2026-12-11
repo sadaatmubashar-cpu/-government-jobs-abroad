@@ -2,10 +2,38 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-21",
-      "location": "Milwaukee, Wisconsin",
-      "title": "Registered Nurse (RN)- Inpatient",
-      "url": "https://www.usajobs.gov/job/895950300"
+      "closingDate": "2026-12-17",
+      "location": "Marion, Illinois",
+      "title": "RN - Clinical Nurse Coordinator",
+      "url": "https://www.usajobs.gov/job/896140300"
+    },
+    {
+      "agency": "Deputy Assistant Secretary for Information and Technology",
+      "closingDate": "2026-12-18",
+      "location": "Location Negotiable After Selection",
+      "title": "IT Specialist (Policy and Planning)",
+      "url": "https://www.usajobs.gov/job/896058800"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-20",
+      "location": "Oklahoma City, Oklahoma",
+      "title": "RN- Assistant Nurse Manager",
+      "url": "https://www.usajobs.gov/job/895996600"
+    },
+    {
+      "agency": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+      "closingDate": "2026-12-23",
+      "location": "Honolulu, Hawaii",
+      "title": "Administrative Officer",
+      "url": "https://www.usajobs.gov/job/895962700"
+    },
+    {
+      "agency": "Department of Energy Headquarters",
+      "closingDate": "2026-12-16",
+      "location": "Oak Ridge, Tennessee",
+      "title": "General Engineer",
+      "url": "https://www.usajobs.gov/job/895916500"
     },
     {
       "agency": "Veterans Health Administration",
@@ -15,39 +43,11 @@
       "url": "https://www.usajobs.gov/job/895851100"
     },
     {
-      "agency": "U.S. Coast Guard",
-      "closingDate": "2026-12-18",
-      "location": "Birmingham, Alabama",
-      "title": "Mechanical Engineer",
-      "url": "https://www.usajobs.gov/job/895855700"
-    },
-    {
       "agency": "Administrative Office of the U.S. Courts",
       "closingDate": "2026-12-23",
       "location": "Washington, District of Columbia",
       "title": "Information Technology Specialist (Security)",
       "url": "https://www.usajobs.gov/job/895768600"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2026-12-15",
-      "location": "Bonneville, Oregon",
-      "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/895770000"
-    },
-    {
-      "agency": "United States Fleet Forces Command",
-      "closingDate": "2026-12-15",
-      "location": "Fort Gordon, Georgia",
-      "title": "ADMINISTRATIVE SPECIALIST",
-      "url": "https://www.usajobs.gov/job/895831000"
-    },
-    {
-      "agency": "Deputy Assistant Secretary for Information and Technology",
-      "closingDate": "2026-12-14",
-      "location": "Location Negotiable After Selection",
-      "title": "Information Technology Specialist",
-      "url": "https://www.usajobs.gov/job/895715200"
     },
     {
       "agency": "Transportation Security Administration",

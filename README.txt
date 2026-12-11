@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v54
+========================================
+Pack version: v54 (11 December 2026) — replaces v53. Daily USAJOBS feed refresh: 10 fresh jobs (posted 7–10 December 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT, 2 administrative, 1 engineer; UK & Europe section unchanged (10 cards); font display=optional CLS fix carried over from v28; sitemap 18 URLs, homepage lastmod 11 December 2026 — koi aur change nahi.
+
 Government Jobs Abroad — Upload Pack v53
 ========================================
 Pack version: v53 (11 December 2026) — replaces v52. New SEO article: Nursing Jobs Abroad for Indian Nurses: UK, US & Australia (slug nursing-jobs-abroad-for-indian-nurses; lead keyword 'nursing jobs abroad for indian nurses'; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 17 -> 18 URLs, llms.txt/llms-full.txt updated (header Last updated 11 December 2026; USA/UK feed intro dates stay 10 December 2026 — feeds unchanged). USA feed unchanged from v52 (lastUpdated 2026-12-10T09:36:00+05:00); UK/Europe section unchanged (10 cards).
