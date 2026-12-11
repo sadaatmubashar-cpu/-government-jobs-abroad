@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 10 December 2026. Contact: support@toolmater.com.
+Last updated: 11 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Nursing Jobs Abroad for Indian Nurses: UK, US & Australia
+URL: https://jobs.toolmater.com/blog/nursing-jobs-abroad-for-indian-nurses/
+Indian nurses: the four main routes are the UK NHS (NMC registration: English test, CBT in India, OSCE in the UK; Health and Care Worker visa; IELTS 7.0 in reading, listening and speaking and 6.5 in writing, 7.0 overall, or OET B / C+ writing), Australia (AHPRA registration, NCLEX-RN and clinical exam, ANMAC skills assessment), the USA (NCLEX-RN, CGFNS VisaScreen, employer-sponsored EB-3 visa; most US federal nursing jobs on USAJOBS legally require US citizenship, with only a narrow Veterans Health exception), and Canada (NNAS assessment, provincial licensing, Job Bank Canada). Fresh graduates are most realistically hired by the UK NHS. Salary varies by country and grade: check the official pay scale (NHS pay bands, Australian state rates, Canadian provincial rates) and never accept a figure quoted only by an agent. Scam warnings: governments and the NHS never sell jobs; Indian nurses use the eMigrate portal and the Protector of Emigrants, while POEA is the Philippines’ channel and does not apply to Indian passport holders.
 
 ### How to Find Government Jobs Abroad: USA, UK, Canada & Europe
 URL: https://jobs.toolmater.com/blog/how-to-find-government-jobs-abroad/

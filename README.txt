@@ -1,6 +1,6 @@
-Government Jobs Abroad — Upload Pack v52
+Government Jobs Abroad — Upload Pack v53
 ========================================
-Pack version: v52 (10 December 2026) — replaces v51. UK & Europe jobs refresh: 5 new NHS jobs (1 posted 10 Dec 2026, 4 posted 9 Dec 2026 — Clinical Research Fellow, Locally Employed Doctor in Emergency Medicine, Registered Nurse - HMP Frankland, 2× Clinical Fellow in Endoscopy); EURES unchanged (2 new Slovak carer vacancies, creationDate 19 Oct 2026, older than the current top 5); USA feed unchanged from v51 (refreshed this morning, lastUpdated 2026-12-10T09:36:00+05:00); sitemap 17 URLs, homepage lastmod 10 December 2026.
+Pack version: v53 (11 December 2026) — replaces v52. New SEO article: Nursing Jobs Abroad for Indian Nurses: UK, US & Australia (slug nursing-jobs-abroad-for-indian-nurses; lead keyword 'nursing jobs abroad for indian nurses'; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 17 -> 18 URLs, llms.txt/llms-full.txt updated (header Last updated 11 December 2026; USA/UK feed intro dates stay 10 December 2026 — feeds unchanged). USA feed unchanged from v52 (lastUpdated 2026-12-10T09:36:00+05:00); UK/Europe section unchanged (10 cards).
 
 Government Jobs Abroad — Upload Pack v46
 ========================================
