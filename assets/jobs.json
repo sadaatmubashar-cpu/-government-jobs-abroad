@@ -1,6 +1,34 @@
 {
   "jobs": [
     {
+      "agency": "Economic Development Administration",
+      "closingDate": "2026-12-18",
+      "location": "Washington, District of Columbia",
+      "title": "Executive Administrative Specialist",
+      "url": "https://www.usajobs.gov/job/896338200"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2026-12-28",
+      "location": "Galveston, Texas",
+      "title": "Civil Engineer",
+      "url": "https://www.usajobs.gov/job/896327900"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-21",
+      "location": "Marion, Illinois",
+      "title": "RN - Infection Preventionist",
+      "url": "https://www.usajobs.gov/job/896305300"
+    },
+    {
+      "agency": "Food Safety and Inspection Service",
+      "closingDate": "2026-12-17",
+      "location": "Urbandale, Iowa",
+      "title": "Administrative Officer (Resource Management Specialist)",
+      "url": "https://www.usajobs.gov/job/896213400"
+    },
+    {
       "agency": "Veterans Health Administration",
       "closingDate": "2026-12-17",
       "location": "Marion, Illinois",
@@ -15,39 +43,11 @@
       "url": "https://www.usajobs.gov/job/896058800"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-20",
-      "location": "Oklahoma City, Oklahoma",
-      "title": "RN- Assistant Nurse Manager",
-      "url": "https://www.usajobs.gov/job/895996600"
-    },
-    {
-      "agency": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
-      "closingDate": "2026-12-23",
-      "location": "Honolulu, Hawaii",
-      "title": "Administrative Officer",
-      "url": "https://www.usajobs.gov/job/895962700"
-    },
-    {
-      "agency": "Department of Energy Headquarters",
-      "closingDate": "2026-12-16",
-      "location": "Oak Ridge, Tennessee",
-      "title": "General Engineer",
-      "url": "https://www.usajobs.gov/job/895916500"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-16",
-      "location": "Fargo, North Dakota",
-      "title": "Administrative Officer-Specialty Care Integrated Clinical Community Service Line",
-      "url": "https://www.usajobs.gov/job/895851100"
-    },
-    {
-      "agency": "Administrative Office of the U.S. Courts",
-      "closingDate": "2026-12-23",
-      "location": "Washington, District of Columbia",
-      "title": "Information Technology Specialist (Security)",
-      "url": "https://www.usajobs.gov/job/895768600"
+      "agency": "Naval Systems Management Activity",
+      "closingDate": "2026-12-14",
+      "location": "Joint Base Anacostia-Bolling, District of Columbia",
+      "title": "SUPERVISORY IT SPECIALIST",
+      "url": "https://www.usajobs.gov/job/896026400"
     },
     {
       "agency": "Transportation Security Administration",
