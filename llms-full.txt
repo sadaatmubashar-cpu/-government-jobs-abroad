@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 12 December 2026. Contact: support@toolmater.com.
+Last updated: 13 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Teaching Jobs Abroad: UK, Canada & English Teaching
+URL: https://jobs.toolmater.com/blog/teaching-jobs-abroad/
+Teaching jobs abroad split into licensed school teaching and English teaching. Licensed routes: England (overseas-qualified teachers can teach up to four years without QTS while working towards it; Skilled Worker visa from a sponsoring school; vacancies on the official Teaching Vacancies service with a visa-sponsorship filter), Canada (no national licence — provincial certification plus a separate work permit or permanent residence; vacancies on Job Bank Canada; never pay for a job offer or LMIA), and Europe (EURES vacancies, local-language and qualification-recognition rules; EPSO institution jobs require EU citizenship). English teaching: degree plus TEFL/TESOL/CELTA for language schools; JET (Japan), EPIK (South Korea, restricted nationalities) and Fulbright English Teaching Assistant (US citizens) programmes set their own eligibility. US federal teaching jobs on USAJOBS legally require US citizenship; public-school teaching is state-licensed. Salaries: check official pay scales, never an agent's figure.
 
 ### Nursing Jobs Abroad for Indian Nurses: UK, US & Australia
 URL: https://jobs.toolmater.com/blog/nursing-jobs-abroad-for-indian-nurses/

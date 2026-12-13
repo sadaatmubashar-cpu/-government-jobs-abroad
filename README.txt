@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v58
+========================================
+Pack version: v58 (13 December 2026) — replaces v57. New SEO article: Teaching Jobs Abroad: UK, Canada & English Teaching (slug teaching-jobs-abroad; lead keyword 'teaching jobs abroad'; 1909 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 18 -> 19 URLs, llms.txt/llms-full.txt updated (header Last updated 13 December 2026; USA/UK feed intro dates stay 12 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v57; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v57
 ========================================
 Pack version: v57 (12 December 2026) — replaces v56. UK & Europe jobs refresh: 5 NHS jobs (posted 11 Dec 2026 — North London NHS Foundation Trust + Queen Elizabeth Hospital King's Lynn) + 2 new Swedish EURES nurse jobs (posted 11 Dec 2026, Sweden SE123; French + Solna posts retired); USA feed unchanged from v56 (refreshed this morning, lastUpdated 2026-12-12T09:36:00+05:00); sitemap 18 URLs, homepage lastmod 12 December 2026.
