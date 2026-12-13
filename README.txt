@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v59
+========================================
+Pack version: v59 (13 December 2026) — replaces v58. Daily USAJOBS feed refresh: 10 fresh jobs (posted 7–12 December 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT, 2 administrative, 1 engineer; UK & Europe section unchanged; font display=optional CLS fix carried over; sitemap 19 URLs, homepage lastmod 13 December 2026.
+
 Government Jobs Abroad — Upload Pack v58
 ========================================
 Pack version: v58 (13 December 2026) — replaces v57. New SEO article: Teaching Jobs Abroad: UK, Canada & English Teaching (slug teaching-jobs-abroad; lead keyword 'teaching jobs abroad'; 1909 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 18 -> 19 URLs, llms.txt/llms-full.txt updated (header Last updated 13 December 2026; USA/UK feed intro dates stay 12 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v57; homepage untouched (Latest guides preview not changed).

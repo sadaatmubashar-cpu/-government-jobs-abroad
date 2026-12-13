@@ -1,18 +1,18 @@
 {
   "jobs": [
     {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2026-12-19",
+      "location": "New Orleans, Louisiana",
+      "title": "Civil Engineer",
+      "url": "https://www.usajobs.gov/job/896365100"
+    },
+    {
       "agency": "Economic Development Administration",
       "closingDate": "2026-12-18",
       "location": "Washington, District of Columbia",
       "title": "Executive Administrative Specialist",
       "url": "https://www.usajobs.gov/job/896338200"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2026-12-28",
-      "location": "Galveston, Texas",
-      "title": "Civil Engineer",
-      "url": "https://www.usajobs.gov/job/896327900"
     },
     {
       "agency": "Veterans Health Administration",
