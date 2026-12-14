@@ -1,6 +1,6 @@
-Government Jobs Abroad — Upload Pack v61
+Government Jobs Abroad — Upload Pack v62
 ========================================
-Pack version: v61 (14 December 2026) — replaces v60. Daily USAJOBS feed refresh: 10 fresh jobs (posted 7–12 December 2026) — 3 Transportation Security Officer, 2 nurse, 2 IT, 2 administrative, 1 engineer; UK & Europe section unchanged (5 NHS + 5 EURES, last updated 13 December 2026); font display=optional CLS fix carried over from v28; sitemap 19 URLs, homepage lastmod 14 December 2026.
+Pack version: v62 (14 December 2026) — replaces v61. UK & Europe jobs refresh: 5 NHS jobs (posted 12–14 Dec 2026 — University Hospitals Birmingham, Foxhill Medical Centre Sheffield, Derby and Burton, Yorkshire Street Surgery) + 5 EURES jobs unchanged (no new EURES jobs today); USA feed unchanged from v61 (refreshed this morning); sitemap 19 URLs, homepage lastmod 14 December 2026.
 
 Government Jobs Abroad — Upload Pack v60
 ========================================
