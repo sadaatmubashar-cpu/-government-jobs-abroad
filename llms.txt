@@ -1,6 +1,6 @@
 # Government Jobs Abroad
 
-Last updated: 14 December 2026. Contact: support@toolmater.com. How to cite this site: link to the page you used — for example, "Government Jobs Abroad (jobs.toolmater.com)" — and note that eligibility rules change and must be confirmed on the official portal.
+Last updated: 15 December 2026. Contact: support@toolmater.com. How to cite this site: link to the page you used — for example, "Government Jobs Abroad (jobs.toolmater.com)" — and note that eligibility rules change and must be confirmed on the official portal.
 
 > Written and edited by Hamid Aziz, site owner. Government Jobs Abroad (https://jobs.toolmater.com/) is a free guide that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -84,7 +84,8 @@ Snapshot of the latest UK and Europe job openings from NHS Jobs (the UK National
 
 ## Blog
 
-- [Blog index](https://jobs.toolmater.com/blog/): All eleven guides below, written for international workers and checked against official sources.
+- [Blog index](https://jobs.toolmater.com/blog/): All twelve guides below, written for international workers and checked against official sources.
+- [US Government Jobs Abroad: Citizenship Rules & Routes](https://jobs.toolmater.com/blog/us-government-jobs-abroad/): US government jobs abroad and who can apply — the federal citizenship rule, Foreign Service Officer/Specialist routes, entry level State Department jobs, overseas USAJOBS posts, DoDEA teaching and Peace Corps (all US citizens), embassy locally employed staff via the ERA portal for people with the right to work in the host country, and government contractors.
 - [Teaching Jobs Abroad: UK, Canada & English Teaching](https://jobs.toolmater.com/blog/teaching-jobs-abroad/): Licensed teaching versus English teaching — UK QTS and Skilled Worker visa via Teaching Vacancies, Canada provincial certification and Job Bank, Europe EURES and language rules, TEFL/JET/EPIK/Fulbright programmes, and why US federal teaching jobs require citizenship.
 - [Nursing Jobs Abroad for Indian Nurses: UK, US & Australia](https://jobs.toolmater.com/blog/nursing-jobs-abroad-for-indian-nurses/): The routes Indian nurses actually use — UK NHS, Australia, USA and Canada — with NMC, AHPRA and NCLEX registration, IELTS scores, exams for fresh graduates, and scam warnings.
 - [How to Find Government Jobs Abroad: USA, UK, Canada & Europe](https://jobs.toolmater.com/blog/how-to-find-government-jobs-abroad/): How to use this website to find government jobs abroad — the 18 pathways, the eligibility checker, the daily USA, UK and Europe job feeds, and the application guides.

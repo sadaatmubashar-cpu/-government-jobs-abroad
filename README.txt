@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v63
+========================================
+Pack version: v63 (15 December 2026) — replaces v62. New SEO article: US Government Jobs Abroad: Citizenship Rules & Routes (slug us-government-jobs-abroad; lead keyword 'us government jobs abroad'; 2232 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 19 -> 20 URLs, llms.txt/llms-full.txt updated (header Last updated 15 December 2026; USA/UK feed intro dates stay 14 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v62; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v62
 ========================================
 Pack version: v62 (14 December 2026) — replaces v61. UK & Europe jobs refresh: 5 NHS jobs (posted 12–14 Dec 2026 — University Hospitals Birmingham, Foxhill Medical Centre Sheffield, Derby and Burton, Yorkshire Street Surgery) + 5 EURES jobs unchanged (no new EURES jobs today); USA feed unchanged from v61 (refreshed this morning); sitemap 19 URLs, homepage lastmod 14 December 2026.
