@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v66
+========================================
+Pack version: v66 (16 December 2026) — replaces v65. USAJOBS feed refresh: 10 jobs posted 14–15 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin/accountant + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v65; font display=optional CLS fix carried over from v28; sitemap 20 URLs, homepage lastmod 16 December 2026.
+
 Government Jobs Abroad — Upload Pack v65
 ========================================
 Pack version: v65 (15 December 2026) — replaces v64. UK & Europe jobs refresh: 5 NHS jobs (posted 14–15 Dec 2026 — University Hospitals Birmingham, Chelsea and Westminster, Dalston Practice, Kent Community Health) + 5 EURES jobs unchanged (new EURES finds were Oct-dated bulk refresh, older than current five); USA feed unchanged from v64; sitemap 20 URLs, homepage lastmod 15 December 2026.
