@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v68
+========================================
+Pack version: v68 (17 December 2026) — replaces v67. New SEO article: Engineering Jobs Abroad: Europe, Canada, UK & USA Routes (slug engineering-jobs-abroad; lead keyword 'engineering jobs abroad'; 2401 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 20 -> 21 URLs, llms.txt/llms-full.txt updated (header Last updated 17 December 2026; USA/UK feed intro dates stay 16 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v67; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v67
 ========================================
 Pack version: v67 (16 December 2026) — replaces v66. UK & Europe jobs refresh: 5 NHS jobs (posted 15 Dec 2026 — Jewish Care, Sussex Partnership, Ansdell Medical Centre, Cambridge University Hospital) + 5 EURES jobs unchanged (new EURES finds were Oct-dated bulk refresh, older than current five); USA feed unchanged from v66; sitemap 20 URLs, homepage lastmod 16 December 2026.

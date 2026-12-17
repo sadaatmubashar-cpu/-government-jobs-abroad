@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 16 December 2026. Contact: support@toolmater.com.
+Last updated: 17 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Engineering Jobs Abroad: Europe, Canada, UK & USA Routes
+URL: https://jobs.toolmater.com/blog/engineering-jobs-abroad/
+Engineering jobs abroad are realistic for degree-qualified engineers, but every country separates the job offer, the work permit and the professional licence. Europe: EURES is the European Commission job-mobility portal covering 31 countries and free to search, but it was built mainly for EU citizens and a vacancy there does not itself grant a non-EU engineer a permit; the EU Blue Card is the combined work and residence permit for highly qualified non-EU workers, generally requiring a recognised degree, a job offer or contract of at least six months matching the qualification, and a salary at or above the threshold set by the country applied to (Germany publishes annual thresholds with a reduced figure for shortage occupations including engineers). Civil engineer jobs abroad sit in design consultancies, contractors, utilities and public infrastructure, with sign-off regulated so foreign engineers often start supervised while recognition completes; mechanical engineer jobs abroad cluster in manufacturing, automotive, energy, process plants and maintenance. Canada: immigration (Express Entry, PNP, work permit) and licensing are separate tracks — engineering is regulated province by province, foreign credential recognition and a licence are required before practising as a Professional Engineer, and an immigration credential assessment does not guarantee the licence. UK: Skilled Worker sponsorship needs a licensed sponsor, an eligible occupation and a salary meeting the general minimum and the occupation going rate on GOV.UK; technician roles qualify only in limited shortage-list cases. USA: most federal engineering posts on USAJOBS require US citizenship, so private employers who sponsor work visas and government contractors are the realistic routes. Never pay a placement fee or for guaranteed sponsorship.
 
 ### US Government Jobs Abroad: Citizenship Rules & Routes
 URL: https://jobs.toolmater.com/blog/us-government-jobs-abroad/
