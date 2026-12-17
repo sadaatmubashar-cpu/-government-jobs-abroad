@@ -1,6 +1,62 @@
 {
   "jobs": [
     {
+      "agency": "Agricultural Research Service",
+      "closingDate": "2026-12-31",
+      "location": "Ames, Iowa",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/896819800"
+    },
+    {
+      "agency": "Offices, Boards and Divisions",
+      "closingDate": "2026-12-22",
+      "location": "Washington, District of Columbia",
+      "title": "IT Program Manager (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/896972500"
+    },
+    {
+      "agency": "Administrative Office of the U.S. Courts",
+      "closingDate": "2027-01-06",
+      "location": "Washington, District of Columbia",
+      "title": "Supervisory Human Resources Specialist (Employee Benefits)",
+      "url": "https://www.usajobs.gov/job/894836600"
+    },
+    {
+      "agency": "Offices, Boards and Divisions",
+      "closingDate": "2026-12-30",
+      "location": "Washington, District of Columbia",
+      "title": "Information Technology Specialist (Applications)",
+      "url": "https://www.usajobs.gov/job/896935400"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-23",
+      "location": "Batavia, Ohio",
+      "title": "Practical Nurse",
+      "url": "https://www.usajobs.gov/job/896380000"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-28",
+      "location": "Columbia, Missouri",
+      "title": "Registered Nurse - Community Living Center Nurse",
+      "url": "https://www.usajobs.gov/job/896888700"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-13",
+      "location": "Stillwater, Oklahoma",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871491000"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2027-01-06",
+      "location": "Wiesbaden, Germany",
+      "title": "Fire Protection Engineer",
+      "url": "https://www.usajobs.gov/job/896671900"
+    },
+    {
       "agency": "Transportation Security Administration",
       "closingDate": "2027-01-12",
       "location": "Kahului, Hawaii",
@@ -8,67 +64,11 @@
       "url": "https://www.usajobs.gov/job/873786300"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-23",
-      "location": "Battle Creek, Michigan",
-      "title": "Registered Nurse - Assistant Nurse Manager",
-      "url": "https://www.usajobs.gov/job/896733500"
-    },
-    {
-      "agency": "Customs and Border Protection",
-      "closingDate": "2026-12-21",
-      "location": "Ashburn, Virginia",
-      "title": "Information Technology Specialist (CUSTSPT)",
-      "url": "https://www.usajobs.gov/job/896572500"
-    },
-    {
-      "agency": "Military Sealift Command",
-      "closingDate": "2026-12-21",
-      "location": "Naval Base, Norfolk, Virginia",
-      "title": "IT SPECIALIST (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/896406000"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-06",
-      "location": "Vicksburg, Mississippi",
-      "title": "2nd Assistant Engineer PLD CL 1",
-      "url": "https://www.usajobs.gov/job/896658900"
-    },
-    {
       "agency": "Transportation Security Administration",
       "closingDate": "2027-01-11",
       "location": "Dayton, Ohio",
       "title": "Transportation Security Officer",
       "url": "https://www.usajobs.gov/job/863796200"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-02-08",
-      "location": "Missoula, Montana",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/863852100"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-22",
-      "location": "Ann Arbor, Michigan",
-      "title": "Registered Nurse",
-      "url": "https://www.usajobs.gov/job/896537300"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-18",
-      "location": "Amarillo, Texas",
-      "title": "Administrative Officer",
-      "url": "https://www.usajobs.gov/job/896281200"
-    },
-    {
-      "agency": "Administrative Office of the U.S. Courts",
-      "closingDate": "2027-01-04",
-      "location": "Washington, District of Columbia",
-      "title": "Supervisory Accountant",
-      "url": "https://www.usajobs.gov/job/894060200"
     }
   ]
 }

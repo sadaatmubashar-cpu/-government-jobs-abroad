@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v69
+========================================
+Pack version: v69 (17 December 2026) — replaces v68. USAJOBS feed refresh: 10 jobs posted 14–16 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin/HR + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v68; font display=optional CLS fix carried over from v28; sitemap 21 URLs, homepage lastmod 17 December 2026.
+
 Government Jobs Abroad — Upload Pack v68
 ========================================
 Pack version: v68 (17 December 2026) — replaces v67. New SEO article: Engineering Jobs Abroad: Europe, Canada, UK & USA Routes (slug engineering-jobs-abroad; lead keyword 'engineering jobs abroad'; 2401 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 20 -> 21 URLs, llms.txt/llms-full.txt updated (header Last updated 17 December 2026; USA/UK feed intro dates stay 16 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v67; homepage untouched (Latest guides preview not changed).
