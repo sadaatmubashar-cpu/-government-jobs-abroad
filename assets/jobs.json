@@ -1,46 +1,53 @@
 {
   "jobs": [
     {
-      "agency": "Agricultural Research Service",
-      "closingDate": "2026-12-31",
-      "location": "Ames, Iowa",
-      "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/896819800"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-04",
+      "location": "Dayton, Ohio",
+      "title": "Nurse",
+      "url": "https://www.usajobs.gov/job/897046100"
     },
     {
-      "agency": "Offices, Boards and Divisions",
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-29",
+      "location": "Cincinnati, Ohio",
+      "title": "Registered Nurse- Inpatient Staff Nurse",
+      "url": "https://www.usajobs.gov/job/897153500"
+    },
+    {
+      "agency": "Citizenship and Immigration Services",
       "closingDate": "2026-12-22",
-      "location": "Washington, District of Columbia",
-      "title": "IT Program Manager (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/896972500"
+      "location": "Multiple Locations",
+      "title": "IT Cybersecurity Specialist (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/897060500"
     },
     {
-      "agency": "Administrative Office of the U.S. Courts",
-      "closingDate": "2027-01-06",
-      "location": "Washington, District of Columbia",
-      "title": "Supervisory Human Resources Specialist (Employee Benefits)",
-      "url": "https://www.usajobs.gov/job/894836600"
+      "agency": "Military Treatment Facilities under DHA",
+      "closingDate": "2026-12-21",
+      "location": "Landstuhl, Germany",
+      "title": "IT Specialist (Policy and Planning)",
+      "url": "https://www.usajobs.gov/job/896077100"
     },
     {
-      "agency": "Offices, Boards and Divisions",
-      "closingDate": "2026-12-30",
-      "location": "Washington, District of Columbia",
-      "title": "Information Technology Specialist (Applications)",
-      "url": "https://www.usajobs.gov/job/896935400"
+      "agency": "Federal Emergency Management Agency",
+      "closingDate": "2026-12-22",
+      "location": "Atlanta, Georgia",
+      "title": "Administrative Specialist",
+      "url": "https://www.usajobs.gov/job/897126400"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-23",
-      "location": "Batavia, Ohio",
-      "title": "Practical Nurse",
-      "url": "https://www.usajobs.gov/job/896380000"
-    },
-    {
-      "agency": "Veterans Health Administration",
+      "agency": "U.S. Coast Guard",
       "closingDate": "2026-12-28",
-      "location": "Columbia, Missouri",
-      "title": "Registered Nurse - Community Living Center Nurse",
-      "url": "https://www.usajobs.gov/job/896888700"
+      "location": "New London, Connecticut",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/897038100"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2027-01-04",
+      "location": "Portland, Oregon",
+      "title": "Electrical Engineer",
+      "url": "https://www.usajobs.gov/job/897207600"
     },
     {
       "agency": "Transportation Security Administration",
@@ -48,13 +55,6 @@
       "location": "Stillwater, Oklahoma",
       "title": "Transportation Security Officer",
       "url": "https://www.usajobs.gov/job/871491000"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-06",
-      "location": "Wiesbaden, Germany",
-      "title": "Fire Protection Engineer",
-      "url": "https://www.usajobs.gov/job/896671900"
     },
     {
       "agency": "Transportation Security Administration",
@@ -65,10 +65,10 @@
     },
     {
       "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-11",
-      "location": "Dayton, Ohio",
+      "closingDate": "2027-02-08",
+      "location": "Missoula, Montana",
       "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/863796200"
+      "url": "https://www.usajobs.gov/job/863852100"
     }
   ]
 }
