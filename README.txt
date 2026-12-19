@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v76
+========================================
+Pack version: v76 (20 December 2026) — replaces v75. Google December 2026 updates settings pass: homepage WebPage schema dateModified corrected 2026-11-23 -> 2026-12-19 (page genuinely updates daily; honest freshness per Dec 10 Quality Rater Guidelines + Jan 2027 core update freshness focus) and stale "updated Nov 2026" claim replaced with "updated daily" in meta/og/twitter/schema descriptions. Feeds, articles, sitemap (22 URLs) unchanged from v75.
+
 Government Jobs Abroad — Upload Pack v75
 ========================================
 Pack version: v75 (19 December 2026) — replaces v74. UK & Europe jobs refresh: 5 NHS nurse jobs posted 18 Dec 2026 + 5 EURES jobs (4 Swedish nurse jobs 18 Dec, French healthcare assistant 17 Dec); USA feed unchanged from v74; sitemap 22 URLs, homepage lastmod 19 December 2026.
