@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 18 December 2026. Contact: support@toolmater.com.
+Last updated: 19 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Healthcare Jobs Abroad: Doctors, Caregivers & UK Routes
+URL: https://jobs.toolmater.com/blog/healthcare-jobs-abroad/
+Healthcare jobs abroad are realistic for registered clinicians, but a doctor, a healthcare assistant and a caregiver face different rules, and every country separates the job offer, the work permit and professional registration. UK: doctors, nurses, midwives, pharmacists, physiotherapists, radiographers, paramedics, social workers and other eligible health professionals can be sponsored by an approved NHS, NHS-supplier or adult social care employer under the Health and Care Worker visa; check the exact occupation on the GOV.UK eligible occupations list and apply through NHS Jobs. Registration is a separate gate: GMC for doctors (international graduates usually via PLAB or an acceptable postgraduate qualification), NMC for nurses, HCPC for allied health professionals. Care worker jobs in the UK for foreigners are closed from overseas: recruitment of care workers and senior care workers from outside the UK closed on 22 July 2025, with in-UK extend/switch only under transitional rules until 22 July 2028; healthcare assistant sponsorship depends on the specific occupation being eligible. Doctor jobs abroad follow registration first (GMC, Canadian provincial regulator, European national recognition plus local language, US state licensing), then a real employer, then the permit. Canada: healthcare and social services occupations have their own Express Entry category-based selection category (list and experience requirement change — check IRCC), employer hiring runs through Job Bank Canada, and licensing is provincial with foreign credential recognition required before practising; an immigration credential assessment does not guarantee a licence. Europe: EURES gathers vacancies across 31 countries and is free to search but was built mainly for EU citizens; non-EU clinicians still need a national work permit or EU Blue Card, national qualification recognition and usually working fluency in the local language for patient-facing roles; caregiver roles are typically employer-tied national permits. USA: most federal healthcare posts on USAJOBS require US citizenship, so private hospital sponsorship after state licensing is the realistic route. Nurses are covered by the separate nursing guide. Never pay a placement fee or for guaranteed sponsorship.
 
 ### Engineering Jobs Abroad: Europe, Canada, UK & USA Routes
 URL: https://jobs.toolmater.com/blog/engineering-jobs-abroad/
