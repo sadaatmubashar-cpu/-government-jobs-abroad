@@ -2,52 +2,52 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-04",
-      "location": "Dayton, Ohio",
-      "title": "Nurse",
-      "url": "https://www.usajobs.gov/job/897046100"
+      "closingDate": "2026-12-28",
+      "location": "Palo Alto, California",
+      "title": "Vocational Nurse",
+      "url": "https://www.usajobs.gov/job/897355700"
+    },
+    {
+      "agency": "Deputy Assistant Secretary for Information and Technology",
+      "closingDate": "2026-12-28",
+      "location": "Multiple Locations",
+      "title": "IT Specialist (Customer Support)",
+      "url": "https://www.usajobs.gov/job/897359500"
     },
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-29",
-      "location": "Cincinnati, Ohio",
-      "title": "Registered Nurse- Inpatient Staff Nurse",
-      "url": "https://www.usajobs.gov/job/897153500"
-    },
-    {
-      "agency": "Citizenship and Immigration Services",
-      "closingDate": "2026-12-22",
-      "location": "Multiple Locations",
-      "title": "IT Cybersecurity Specialist (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/897060500"
-    },
-    {
-      "agency": "Military Treatment Facilities under DHA",
-      "closingDate": "2026-12-21",
-      "location": "Landstuhl, Germany",
-      "title": "IT Specialist (Policy and Planning)",
-      "url": "https://www.usajobs.gov/job/896077100"
-    },
-    {
-      "agency": "Federal Emergency Management Agency",
-      "closingDate": "2026-12-22",
-      "location": "Atlanta, Georgia",
-      "title": "Administrative Specialist",
-      "url": "https://www.usajobs.gov/job/897126400"
-    },
-    {
-      "agency": "U.S. Coast Guard",
-      "closingDate": "2026-12-28",
-      "location": "New London, Connecticut",
+      "closingDate": "2026-12-23",
+      "location": "Fresno, California",
       "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/897038100"
+      "url": "https://www.usajobs.gov/job/897403400"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2026-12-28",
+      "location": "Walla Walla, Washington",
+      "title": "Administrative Services Assistant",
+      "url": "https://www.usajobs.gov/job/896781500"
+    },
+    {
+      "agency": "Immediate Office of the Chief of Naval Operations",
+      "closingDate": "2026-12-23",
+      "location": "Washington Navy Yard, District of Columbia",
+      "title": "IT SPECIALIST",
+      "url": "https://www.usajobs.gov/job/896881600"
     },
     {
       "agency": "U.S. Army Corps of Engineers",
       "closingDate": "2027-01-04",
-      "location": "Portland, Oregon",
+      "location": "Multiple Locations",
       "title": "Electrical Engineer",
-      "url": "https://www.usajobs.gov/job/897207600"
+      "url": "https://www.usajobs.gov/job/896833700"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-23",
+      "location": "Batavia, Ohio",
+      "title": "Practical Nurse",
+      "url": "https://www.usajobs.gov/job/896380000"
     },
     {
       "agency": "Transportation Security Administration",
@@ -65,10 +65,10 @@
     },
     {
       "agency": "Transportation Security Administration",
-      "closingDate": "2027-02-08",
-      "location": "Missoula, Montana",
+      "closingDate": "2027-01-11",
+      "location": "Dayton, Ohio",
       "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/863852100"
+      "url": "https://www.usajobs.gov/job/863796200"
     }
   ]
 }

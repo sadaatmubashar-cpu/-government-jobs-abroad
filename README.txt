@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v74
+========================================
+Pack version: v74 (19 December 2026) — replaces v73. USAJOBS feed refresh: 10 jobs posted 14–18 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin/HR + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v73; font display=optional CLS fix carried over from v28; sitemap 22 URLs, homepage lastmod 19 December 2026.
+
 Government Jobs Abroad — Upload Pack v73
 ========================================
 Pack version: v73 (19 December 2026) — replaces v72. New SEO article: Healthcare Jobs Abroad: Doctors, Caregivers & UK Routes (slug healthcare-jobs-abroad; lead keyword 'healthcare jobs abroad'; 2560 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 21 -> 22 URLs, llms.txt/llms-full.txt updated (header Last updated 19 December 2026; USA/UK feed intro dates stay 18 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v72; homepage untouched (Latest guides preview not changed).
