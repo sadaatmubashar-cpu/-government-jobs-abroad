@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v77
+========================================
+Pack version: v77 (20 December 2026) — replaces v76. USAJOBS feed refresh: 10 jobs posted 14–18 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles; no new postings 19–20 Dec — weekend); UK/Europe section unchanged from v76; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-20; sitemap 22 URLs.
+
 Government Jobs Abroad — Upload Pack v76
 ========================================
 Pack version: v76 (20 December 2026) — replaces v75. Google December 2026 updates settings pass: homepage WebPage schema dateModified corrected 2026-11-23 -> 2026-12-19 (page genuinely updates daily; honest freshness per Dec 10 Quality Rater Guidelines + Jan 2027 core update freshness focus) and stale "updated Nov 2026" claim replaced with "updated daily" in meta/og/twitter/schema descriptions. Feeds, articles, sitemap (22 URLs) unchanged from v75.
