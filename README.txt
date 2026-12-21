@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v79
+========================================
+Pack version: v79 (21 December 2026) — replaces v78. New SEO article: IT Jobs Abroad: Software Roles in Europe, Canada & UK (slug it-jobs-abroad; lead keyword 'it jobs abroad'; 2452 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 22 -> 23 URLs, llms.txt/llms-full.txt updated (header Last updated 21 December 2026; USA/UK feed intro dates stay 20 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v78; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v78
 ========================================
 Pack version: v78 (20 December 2026) — replaces v77. UK & Europe jobs refresh: 5 NHS nurse jobs posted 19 Dec 2026 + 5 EURES jobs unchanged (4 Swedish nurse jobs 18 Dec, French healthcare assistant 17 Dec; no new EURES jobs); USA feed unchanged from v77; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-20; sitemap 22 URLs.
