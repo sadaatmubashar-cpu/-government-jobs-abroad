@@ -2,52 +2,59 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-23",
-      "location": "Fresno, California",
-      "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/897403400"
+      "closingDate": "2026-12-31",
+      "location": "White River Junction, Vermont",
+      "title": "Nurse",
+      "url": "https://www.usajobs.gov/job/897552800"
     },
     {
       "agency": "Deputy Assistant Secretary for Information and Technology",
       "closingDate": "2026-12-28",
-      "location": "Multiple Locations",
-      "title": "IT Specialist (Customer Support)",
-      "url": "https://www.usajobs.gov/job/897359500"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-28",
-      "location": "Palo Alto, California",
-      "title": "Vocational Nurse",
-      "url": "https://www.usajobs.gov/job/897355700"
-    },
-    {
-      "agency": "U.S. Military Entrance Processing Command",
-      "closingDate": "2026-12-30",
-      "location": "Des Moines, Iowa",
-      "title": "Administrative Support Technician",
-      "url": "https://www.usajobs.gov/job/897255200"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-10",
-      "location": "Pittsburgh, Pennsylvania",
-      "title": "Supervisory Interdisciplinary Architect/Engineer",
-      "url": "https://www.usajobs.gov/job/896995000"
+      "location": "Location Negotiable After Selection",
+      "title": "IT Specialist",
+      "url": "https://www.usajobs.gov/job/897523700"
     },
     {
       "agency": "Veterans Health Administration",
       "closingDate": "2026-12-29",
-      "location": "Cincinnati, Ohio",
-      "title": "Registered Nurse- Inpatient Staff Nurse",
-      "url": "https://www.usajobs.gov/job/897153500"
+      "location": "Orlando, Florida",
+      "title": "Registered Nurse-Chief Nurse Mental Health",
+      "url": "https://www.usajobs.gov/job/897514400"
     },
     {
-      "agency": "Citizenship and Immigration Services",
-      "closingDate": "2026-12-22",
+      "agency": "Small Business Administration",
+      "closingDate": "2026-12-30",
+      "location": "Buffalo, New York",
+      "title": "Administrative Operations Specialist",
+      "url": "https://www.usajobs.gov/job/897425500"
+    },
+    {
+      "agency": "Military Treatment Facilities under DHA",
+      "closingDate": "2026-12-28",
+      "location": "Naval Medical Center, San Diego, California",
+      "title": "Administrative Officer",
+      "url": "https://www.usajobs.gov/job/897416300"
+    },
+    {
+      "agency": "Office of Justice Programs",
+      "closingDate": "2027-01-05",
+      "location": "Washington, District of Columbia",
+      "title": "IT Specialist",
+      "url": "https://www.usajobs.gov/job/897188500"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2027-01-04",
       "location": "Multiple Locations",
-      "title": "IT Cybersecurity Specialist (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/897060500"
+      "title": "Lead Civil Engineer",
+      "url": "https://www.usajobs.gov/job/897144000"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-19",
+      "location": "Swanton, Ohio",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/872930400"
     },
     {
       "agency": "Transportation Security Administration",
@@ -62,13 +69,6 @@
       "location": "Kahului, Hawaii",
       "title": "Transportation Security Officer",
       "url": "https://www.usajobs.gov/job/873786300"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-11",
-      "location": "Dayton, Ohio",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/863796200"
     }
   ]
 }
