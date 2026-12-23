@@ -2,24 +2,52 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-07",
+      "location": "Biloxi, Mississippi",
+      "title": "Registered Nurse-Nurse Manager",
+      "url": "https://www.usajobs.gov/job/897627500"
+    },
+    {
+      "agency": "Nuclear Regulatory Commission",
+      "closingDate": "2027-01-04",
+      "location": "Multiple Locations",
+      "title": "IT Specialist",
+      "url": "https://www.usajobs.gov/job/897639500"
+    },
+    {
+      "agency": "Naval Education and Training Command",
+      "closingDate": "2027-01-25",
+      "location": "Newport, Rhode Island",
+      "title": "IT Specialist (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/897718500"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-15",
+      "location": "Owensboro, Kentucky",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/861219000"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-15",
+      "location": "Paducah, Kentucky",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/861219500"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-20",
+      "location": "Middletown, Pennsylvania",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/870677300"
+    },
+    {
+      "agency": "Veterans Health Administration",
       "closingDate": "2026-12-31",
       "location": "White River Junction, Vermont",
       "title": "Nurse",
       "url": "https://www.usajobs.gov/job/897552800"
-    },
-    {
-      "agency": "Deputy Assistant Secretary for Information and Technology",
-      "closingDate": "2026-12-28",
-      "location": "Location Negotiable After Selection",
-      "title": "IT Specialist",
-      "url": "https://www.usajobs.gov/job/897523700"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-29",
-      "location": "Orlando, Florida",
-      "title": "Registered Nurse-Chief Nurse Mental Health",
-      "url": "https://www.usajobs.gov/job/897514400"
     },
     {
       "agency": "Small Business Administration",
@@ -36,39 +64,11 @@
       "url": "https://www.usajobs.gov/job/897416300"
     },
     {
-      "agency": "Office of Justice Programs",
-      "closingDate": "2027-01-05",
-      "location": "Washington, District of Columbia",
-      "title": "IT Specialist",
-      "url": "https://www.usajobs.gov/job/897188500"
-    },
-    {
       "agency": "U.S. Army Corps of Engineers",
       "closingDate": "2027-01-04",
       "location": "Multiple Locations",
       "title": "Lead Civil Engineer",
       "url": "https://www.usajobs.gov/job/897144000"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-19",
-      "location": "Swanton, Ohio",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/872930400"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-13",
-      "location": "Stillwater, Oklahoma",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/871491000"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-12",
-      "location": "Kahului, Hawaii",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/873786300"
     }
   ]
 }

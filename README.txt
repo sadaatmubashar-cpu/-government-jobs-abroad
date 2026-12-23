@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v85
+========================================
+Pack version: v85 (23 December 2026) — replaces v84. USAJOBS feed refresh: 10 jobs posted 21–22 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v84; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-23; sitemap 24 URLs.
+
 Government Jobs Abroad — Upload Pack v84
 ========================================
 Pack version: v84 (23 December 2026) — replaces v83. New SEO article: Volunteer Nursing Jobs Abroad: Real Routes & Honest Costs (slug volunteer-nursing-jobs-abroad; lead keyword 'volunteer nursing jobs abroad'; 2138 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 23 -> 24 URLs, llms.txt/llms-full.txt updated (header Last updated 23 December 2026; USA/UK feed intro dates stay 22 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v83; homepage untouched (Latest guides preview not changed).
