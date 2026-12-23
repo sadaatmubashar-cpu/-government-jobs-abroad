@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 22 December 2026. Contact: support@toolmater.com.
+Last updated: 23 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Volunteer Nursing Jobs Abroad: Real Routes & Honest Costs
+URL: https://jobs.toolmater.com/blog/volunteer-nursing-jobs-abroad/
+Volunteer nursing jobs abroad cover two different worlds: genuine humanitarian routes with a salary or living allowance, insurance and clinical supervision, and commercial companies selling short placements for programme fees. MSF (Doctors Without Borders) field nurses are employees with a salary or monthly indemnity, travel, accommodation and insurance; MSF requires an appropriate nursing diploma or degree, a current valid licence, at least two to three years of relevant professional experience after training, recent practical experience and experience supervising, managing or training staff, with first missions usually nine to twelve months and no choice of destination. Emergency, paediatrics, infectious diseases, tropical medicine, nutrition, HIV/AIDS, tuberculosis and vaccination-campaign experience is valued, and French or Arabic is a strong asset. UN Volunteers places volunteers with UN agencies including WHO and UNICEF: onsite volunteers receive a monthly Volunteer Living Allowance, insurance, leave and entry and exit lump sums but no salary; registration and applying are free at app.unv.org, UNV charges no fee at any stage, and eligibility runs from associate to specialist and expert levels with requirements set per advert. Peace Corps health Volunteers must be US citizens aged at least 18 with no upper age limit, serve two years plus about three months of training, and receive housing, a living allowance, medical and dental care and travel with no fee to participate; the work is mainly community health, health education and HIV/AIDS programmes, not hospital nursing, and non-US citizens cannot join. WHO is primarily an employer: most roles are paid staff or consultant contracts on WHO careers, and volunteer-style entry runs through UN Volunteers assignments hosted by WHO. Commercial placements should be judged as a purchase: check what the fee covers, who supervises clinically, whether you are licensed to practise in the host country, what insurance applies and how much of the fee reaches the host clinic; unlicensed clinical work is a patient-safety red flag. Never pay for a guaranteed MSF, WHO, UN or Peace Corps placement.
 
 ### IT Jobs Abroad: Software Roles in Europe, Canada & UK
 URL: https://jobs.toolmater.com/blog/it-jobs-abroad/

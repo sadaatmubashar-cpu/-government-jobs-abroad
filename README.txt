@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v84
+========================================
+Pack version: v84 (23 December 2026) — replaces v83. New SEO article: Volunteer Nursing Jobs Abroad: Real Routes & Honest Costs (slug volunteer-nursing-jobs-abroad; lead keyword 'volunteer nursing jobs abroad'; 2138 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 23 -> 24 URLs, llms.txt/llms-full.txt updated (header Last updated 23 December 2026; USA/UK feed intro dates stay 22 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v83; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v83
 ========================================
 Pack version: v83 (22 December 2026) — replaces v82. UK & Europe jobs refresh: 5 NHS jobs posted 21 Dec 2026 + EURES 2 France jobs posted 22 Dec 2026, 1 France 21 Dec and 2 Swedish nurse jobs 18 Dec 2026; USA feed unchanged from v82; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-22; sitemap 23 URLs.
