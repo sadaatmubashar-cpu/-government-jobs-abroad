@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v88
+========================================
+Pack version: v88 (24 December 2026) — replaces v87. UK & Europe jobs refresh: 5 NHS jobs posted 23 Dec 2026 (Chemotherapy Staff Nurse, PCN Proactive Care Nurse, GP, Clinical Nurse Specialist, Locum Consultant Respiratory Medicine), EURES top-5 unchanged (2 France 22 Dec, 1 France + 2 Slovakia 21 Dec 2026 — today's new EURES vacancies were created 2–10 Dec, older than the current top-5); USA feed unchanged from v87; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-24; sitemap 24 URLs.
+
 Government Jobs Abroad — Upload Pack v87
 ========================================
 Pack version: v87 (24 December 2026) — replaces v86. USAJOBS feed refresh: 10 jobs posted 22–23 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v86; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-24; sitemap 24 URLs.
