@@ -1,74 +1,74 @@
 {
-  "jobs": [
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-07",
-      "location": "Biloxi, Mississippi",
-      "title": "Registered Nurse-Nurse Manager",
-      "url": "https://www.usajobs.gov/job/897627500"
-    },
-    {
-      "agency": "Nuclear Regulatory Commission",
-      "closingDate": "2027-01-04",
-      "location": "Multiple Locations",
-      "title": "IT Specialist",
-      "url": "https://www.usajobs.gov/job/897639500"
-    },
-    {
-      "agency": "Naval Education and Training Command",
-      "closingDate": "2027-01-25",
-      "location": "Newport, Rhode Island",
-      "title": "IT Specialist (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/897718500"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-15",
-      "location": "Owensboro, Kentucky",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/861219000"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-15",
-      "location": "Paducah, Kentucky",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/861219500"
-    },
-    {
-      "agency": "Transportation Security Administration",
-      "closingDate": "2027-01-20",
-      "location": "Middletown, Pennsylvania",
-      "title": "Transportation Security Officer",
-      "url": "https://www.usajobs.gov/job/870677300"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-31",
-      "location": "White River Junction, Vermont",
-      "title": "Nurse",
-      "url": "https://www.usajobs.gov/job/897552800"
-    },
-    {
-      "agency": "Small Business Administration",
-      "closingDate": "2026-12-30",
-      "location": "Buffalo, New York",
-      "title": "Administrative Operations Specialist",
-      "url": "https://www.usajobs.gov/job/897425500"
-    },
-    {
-      "agency": "Military Treatment Facilities under DHA",
-      "closingDate": "2026-12-28",
-      "location": "Naval Medical Center, San Diego, California",
-      "title": "Administrative Officer",
-      "url": "https://www.usajobs.gov/job/897416300"
-    },
-    {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-04",
-      "location": "Multiple Locations",
-      "title": "Lead Civil Engineer",
-      "url": "https://www.usajobs.gov/job/897144000"
-    }
-  ]
+ "jobs": [
+  {
+   "agency": "Veterans Health Administration",
+   "closingDate": "2027-01-11",
+   "location": "Oklahoma City, Oklahoma",
+   "title": "Nurse Manager/Registered Nurse",
+   "url": "https://www.usajobs.gov/job/897885000"
+  },
+  {
+   "agency": "Veterans Health Administration",
+   "closingDate": "2026-12-31",
+   "location": "San Antonio, Texas",
+   "title": "Vocational Nurse",
+   "url": "https://www.usajobs.gov/job/897616400"
+  },
+  {
+   "agency": "Deputy Assistant Secretary for Information and Technology",
+   "closingDate": "2026-12-28",
+   "location": "Location Negotiable After Selection",
+   "title": "IT Specialist (System Analyst)",
+   "url": "https://www.usajobs.gov/job/897826100"
+  },
+  {
+   "agency": "Patent and Trademark Office",
+   "closingDate": "2026-12-30",
+   "location": "Alexandria, Virginia",
+   "title": "Information Technology Specialist (INET)",
+   "url": "https://www.usajobs.gov/job/897795700"
+  },
+  {
+   "agency": "Bureau of Prisons/Federal Prison System",
+   "closingDate": "2027-01-04",
+   "location": "Washington, District of Columbia",
+   "title": "Administrative Officer (Administrative Officer)",
+   "url": "https://www.usajobs.gov/job/897806300"
+  },
+  {
+   "agency": "Architect of the Capitol",
+   "closingDate": "2027-01-13",
+   "location": "Washington, District of Columbia",
+   "title": "Electrical Engineer",
+   "url": "https://www.usajobs.gov/job/897817200"
+  },
+  {
+   "agency": "Transportation Security Administration",
+   "closingDate": "2027-01-21",
+   "location": "Watertown, South Dakota",
+   "title": "Transportation Security Officer",
+   "url": "https://www.usajobs.gov/job/871982100"
+  },
+  {
+   "agency": "Transportation Security Administration",
+   "closingDate": "2027-01-21",
+   "location": "Pasco, Washington",
+   "title": "Transportation Security Officer",
+   "url": "https://www.usajobs.gov/job/871536900"
+  },
+  {
+   "agency": "Transportation Security Administration",
+   "closingDate": "2027-01-21",
+   "location": "East Wenatchee, Washington",
+   "title": "Transportation Security Officer",
+   "url": "https://www.usajobs.gov/job/871534800"
+  },
+  {
+   "agency": "Federal Maritime Commission",
+   "closingDate": "2027-01-11",
+   "location": "Washington, District of Columbia",
+   "title": "Administrative Law Judge",
+   "url": "https://www.usajobs.gov/job/897888400"
+  }
+ ]
 }
