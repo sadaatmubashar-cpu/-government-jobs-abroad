@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v89
+========================================
+Pack version: v89 (25 December 2026) — replaces v88. New SEO article: Jobs in Germany for Foreigners: Blue Card & Chancenkarte (slug jobs-in-germany-for-foreigners; lead keyword 'jobs in germany for foreigners'; 2400 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 24 -> 25 URLs, llms.txt/llms-full.txt updated (header Last updated 25 December 2026; USA/UK feed intro dates stay 24 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v88; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v88
 ========================================
 Pack version: v88 (24 December 2026) — replaces v87. UK & Europe jobs refresh: 5 NHS jobs posted 23 Dec 2026 (Chemotherapy Staff Nurse, PCN Proactive Care Nurse, GP, Clinical Nurse Specialist, Locum Consultant Respiratory Medicine), EURES top-5 unchanged (2 France 22 Dec, 1 France + 2 Slovakia 21 Dec 2026 — today's new EURES vacancies were created 2–10 Dec, older than the current top-5); USA feed unchanged from v87; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-24; sitemap 24 URLs.
