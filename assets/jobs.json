@@ -1,6 +1,13 @@
 {
  "jobs": [
   {
+   "agency": "Deputy Assistant Secretary for Information and Technology",
+   "closingDate": "2026-12-29",
+   "location": "San Juan, Puerto Rico",
+   "title": "Supervisory IT Specialist",
+   "url": "https://www.usajobs.gov/job/897930000"
+  },
+  {
    "agency": "Veterans Health Administration",
    "closingDate": "2027-01-11",
    "location": "Oklahoma City, Oklahoma",
@@ -22,18 +29,18 @@
    "url": "https://www.usajobs.gov/job/897826100"
   },
   {
-   "agency": "Patent and Trademark Office",
-   "closingDate": "2026-12-30",
-   "location": "Alexandria, Virginia",
-   "title": "Information Technology Specialist (INET)",
-   "url": "https://www.usajobs.gov/job/897795700"
-  },
-  {
    "agency": "Bureau of Prisons/Federal Prison System",
    "closingDate": "2027-01-04",
    "location": "Washington, District of Columbia",
    "title": "Administrative Officer (Administrative Officer)",
    "url": "https://www.usajobs.gov/job/897806300"
+  },
+  {
+   "agency": "U.S. Army Reserve Command",
+   "closingDate": "2027-01-04",
+   "location": "Denver, Colorado",
+   "title": "Unit Administrative Technician",
+   "url": "https://www.usajobs.gov/job/897466400"
   },
   {
    "agency": "Architect of the Capitol",
@@ -62,13 +69,6 @@
    "location": "East Wenatchee, Washington",
    "title": "Transportation Security Officer",
    "url": "https://www.usajobs.gov/job/871534800"
-  },
-  {
-   "agency": "Federal Maritime Commission",
-   "closingDate": "2027-01-11",
-   "location": "Washington, District of Columbia",
-   "title": "Administrative Law Judge",
-   "url": "https://www.usajobs.gov/job/897888400"
   }
  ]
 }

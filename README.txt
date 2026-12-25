@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v90
+========================================
+Pack version: v90 (25 December 2026) — replaces v89. USAJOBS feed refresh: 10 jobs posted 23–24 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v89; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-25; sitemap 25 URLs.
+
 Government Jobs Abroad — Upload Pack v89
 ========================================
 Pack version: v89 (25 December 2026) — replaces v88. New SEO article: Jobs in Germany for Foreigners: Blue Card & Chancenkarte (slug jobs-in-germany-for-foreigners; lead keyword 'jobs in germany for foreigners'; 2400 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 24 -> 25 URLs, llms.txt/llms-full.txt updated (header Last updated 25 December 2026; USA/UK feed intro dates stay 24 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v88; homepage untouched (Latest guides preview not changed).
