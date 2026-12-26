@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v93
+========================================
+Pack version: v93 (26 December 2026) — replaces v92. UK & Europe jobs refresh: NHS top-5 led by 2 jobs posted 25 Dec 2026 (Salaried GP, Registered Nurse) + 3 posted 24 Dec; EURES top-5 led by 1 France healthcare assistant posted 26 Dec + 3 France nurse/healthcare jobs posted 24 Dec + 1 France 22 Dec; USA feed unchanged from v92; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-26; sitemap 25 URLs.
+
 Government Jobs Abroad — Upload Pack v92
 ========================================
 Pack version: v92 (26 December 2026) — replaces v91. USAJOBS feed refresh: 10 jobs posted 23–24 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v91; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-26; sitemap 25 URLs.
