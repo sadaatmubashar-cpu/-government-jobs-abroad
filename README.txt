@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v96
+========================================
+Pack version: v96 (27 December 2026) — replaces v95. UK & Europe jobs refresh: NHS top-5 all posted 26 Dec 2026 (2 Akari Care Registered Nurse + 3 Barchester RGN roles); EURES top-5 = 1 France healthcare assistant posted 26 Dec + 4 France nurse/healthcare jobs posted 24 Dec; USA feed unchanged from v95; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-27; sitemap 26 URLs.
+
 Government Jobs Abroad — Upload Pack v95
 ========================================
 Pack version: v95 (27 December 2026) — replaces v94. USAJOBS feed refresh: 10 jobs posted 23–26 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v94; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-27; sitemap 26 URLs.
