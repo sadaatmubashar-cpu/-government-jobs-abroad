@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v99
+========================================
+Pack version: v99 (27 December 2026) — replaces v98. On-page SEO audit fixes (SBMM audit 27 Dec: SEO 97, On-Page 94, Technical 100, 0 errors): homepage meta description shortened 156→138 chars (pixel-width warning); repeated USAJOBS pathway-card note varied per pathway (repeated-blocks warning; daily feed cards keep the standard note); homepage Blog schema now uses each article's own image with dateModified 2026-12-27; article modified dates bumped to 2026-12-27 (3-pictures change); footer link tap targets raised to 36px. GA not added (tracking decision pending with user); hreflang not needed (single-language site). USA feed, UK/Europe section, sitemap (26 URLs) unchanged.
+
 Government Jobs Abroad — Upload Pack v98
 ========================================
 Pack version: v98 (27 December 2026) — replaces v97. Three pictures per article (user rule 27 Dec): 44 new photorealistic 1200x675 images added across all 18 articles (10 articles went 1→3 pictures, 8 older articles 0→3), spread intro/middle/before-FAQ with descriptive alt text; og:image updated on the 8 articles that previously used the default. FAQ already ended every article — unchanged. USA feed, UK/Europe section, sitemap (26 URLs) unchanged.
