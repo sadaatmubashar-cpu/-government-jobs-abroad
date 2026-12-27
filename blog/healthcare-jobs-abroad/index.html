@@ -215,7 +215,7 @@ footer strong{color:var(--ink)}
 
 /* === Mobile menu + responsive hardening === */
 body{overflow-x:hidden;overflow-x:clip}
-img,svg,video,iframe{max-width:100%}
+img,svg,video,iframe{max-width:100%;height:auto}
 a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
 .nav-toggle{display:none;align-items:center;gap:9px;margin-left:auto;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;min-width:48px;min-height:48px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700;color:var(--navy)}
 .nav-toggle-bars{display:inline-flex;flex-direction:column;gap:5px;flex:none}
@@ -256,6 +256,28 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
   .blog-nav .btn{flex:1 1 100%}
   .crumbs{font-size:.86rem}
   .btn{max-width:100%}
+}
+
+/* === Article images + tables — mobile fix (27 Dec 2026) === */
+.blog-article figure{margin:20px 0}
+.blog-article figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.blog-article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem}
+.blog-article caption{text-align:left;padding:0 0 8px;font-size:.88rem;color:var(--muted)}
+.blog-article th,.blog-article td{padding:11px 13px;text-align:left;vertical-align:top;border:1px solid var(--line)}
+.blog-article thead th{background:var(--bg);color:var(--navy);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.blog-article tbody th{color:var(--navy)}
+@media (max-width:640px){
+  .blog-article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .blog-article th,.blog-article td{min-width:150px}
+  .blog-article th:first-child,.blog-article td:first-child{min-width:120px}
+  .blog-article table:has(td[data-label]){display:block;overflow:visible;border-collapse:separate}
+  .blog-article table:has(td[data-label]) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .blog-article table:has(td[data-label]) tbody,.blog-article table:has(td[data-label]) tr{display:block}
+  .blog-article table:has(td[data-label]) tr{border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin-bottom:12px;background:var(--surface)}
+  .blog-article table:has(td[data-label]) td{display:block;min-width:0;border:0;border-top:1px solid var(--line);padding:9px 0}
+  .blog-article table:has(td[data-label]) td:first-child{border-top:0;font-weight:700;color:var(--navy)}
+  .blog-article table:has(td[data-label]) td::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+  .blog-article table:has(td[data-label]) td:first-child::before{display:none}
 }
 </style>
 <script type="application/ld+json">
@@ -325,10 +347,10 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
         <table>
           <thead><tr><th>Route</th><th>Who it suits</th><th>Where to start</th></tr></thead>
           <tbody>
-            <tr><td>UK — Health and Care Worker visa</td><td>Doctors, nurses, pharmacists and allied health professionals with a licensed sponsor; care work from overseas is closed</td><td>NHS Jobs and the GOV.UK eligible occupations list</td></tr>
-            <tr><td>Canada — Express Entry / PNP + provincial licence</td><td>Healthcare professionals who can immigrate, then license province by province</td><td>IRCC, Job Bank Canada and the provincial regulator</td></tr>
-            <tr><td>Europe — EURES + national permit or EU Blue Card</td><td>Clinicians with recognised qualifications and the local language</td><td>EURES portal, then the country's permit and recognition rules</td></tr>
-            <tr><td>USA — private hospital sponsorship</td><td>Specialists a health system will sponsor after state licensing; federal posts are mostly citizens-only</td><td>The hospital's own careers page; USAJOBS only if eligible</td></tr>
+            <tr><td data-label="Route">UK — Health and Care Worker visa</td><td data-label="Who it suits">Doctors, nurses, pharmacists and allied health professionals with a licensed sponsor; care work from overseas is closed</td><td data-label="Where to start">NHS Jobs and the GOV.UK eligible occupations list</td></tr>
+            <tr><td data-label="Route">Canada — Express Entry / PNP + provincial licence</td><td data-label="Who it suits">Healthcare professionals who can immigrate, then license province by province</td><td data-label="Where to start">IRCC, Job Bank Canada and the provincial regulator</td></tr>
+            <tr><td data-label="Route">Europe — EURES + national permit or EU Blue Card</td><td data-label="Who it suits">Clinicians with recognised qualifications and the local language</td><td data-label="Where to start">EURES portal, then the country's permit and recognition rules</td></tr>
+            <tr><td data-label="Route">USA — private hospital sponsorship</td><td data-label="Who it suits">Specialists a health system will sponsor after state licensing; federal posts are mostly citizens-only</td><td data-label="Where to start">The hospital's own careers page; USAJOBS only if eligible</td></tr>
           </tbody>
         </table>
 

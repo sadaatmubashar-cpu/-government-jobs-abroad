@@ -215,7 +215,7 @@ footer strong{color:var(--ink)}
 
 /* === Mobile menu + responsive hardening === */
 body{overflow-x:hidden;overflow-x:clip}
-img,svg,video,iframe{max-width:100%}
+img,svg,video,iframe{max-width:100%;height:auto}
 a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
 .nav-toggle{display:none;align-items:center;gap:9px;margin-left:auto;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;min-width:48px;min-height:48px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700;color:var(--navy)}
 .nav-toggle-bars{display:inline-flex;flex-direction:column;gap:5px;flex:none}
@@ -256,6 +256,28 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
   .blog-nav .btn{flex:1 1 100%}
   .crumbs{font-size:.86rem}
   .btn{max-width:100%}
+}
+
+/* === Article images + tables — mobile fix (27 Dec 2026) === */
+.blog-article figure{margin:20px 0}
+.blog-article figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.blog-article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem}
+.blog-article caption{text-align:left;padding:0 0 8px;font-size:.88rem;color:var(--muted)}
+.blog-article th,.blog-article td{padding:11px 13px;text-align:left;vertical-align:top;border:1px solid var(--line)}
+.blog-article thead th{background:var(--bg);color:var(--navy);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.blog-article tbody th{color:var(--navy)}
+@media (max-width:640px){
+  .blog-article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .blog-article th,.blog-article td{min-width:150px}
+  .blog-article th:first-child,.blog-article td:first-child{min-width:120px}
+  .blog-article table:has(td[data-label]){display:block;overflow:visible;border-collapse:separate}
+  .blog-article table:has(td[data-label]) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .blog-article table:has(td[data-label]) tbody,.blog-article table:has(td[data-label]) tr{display:block}
+  .blog-article table:has(td[data-label]) tr{border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin-bottom:12px;background:var(--surface)}
+  .blog-article table:has(td[data-label]) td{display:block;min-width:0;border:0;border-top:1px solid var(--line);padding:9px 0}
+  .blog-article table:has(td[data-label]) td:first-child{border-top:0;font-weight:700;color:var(--navy)}
+  .blog-article table:has(td[data-label]) td::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+  .blog-article table:has(td[data-label]) td:first-child::before{display:none}
 }
 </style>
 <script type="application/ld+json">
@@ -319,11 +341,11 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
         <table>
           <thead><tr><th>Route</th><th>Who can apply</th><th>What you receive</th><th>Typical length</th></tr></thead>
           <tbody>
-            <tr><td>MSF field nurse</td><td>Licensed nurses with 2–3+ years of relevant experience and supervision skills</td><td>Salary or monthly indemnity, travel, accommodation, insurance</td><td>9–12 month first missions</td></tr>
-            <tr><td>UN Volunteers health assignment</td><td>Experience level set per advert, from associate to expert</td><td>Monthly living allowance, insurance, lump sums — no salary</td><td>1–48 months</td></tr>
-            <tr><td>Peace Corps health Volunteer</td><td>US citizens aged 18+, medically and legally cleared</td><td>Housing, living allowance, medical and dental care, travel</td><td>About 27 months incl. training</td></tr>
-            <tr><td>WHO staff / consultant</td><td>Experienced health professionals; per-vacancy requirements</td><td>Paid contract</td><td>Per contract</td></tr>
-            <tr><td>Commercial placement companies</td><td>Almost anyone who pays</td><td>A placement you fund yourself; quality varies widely</td><td>Often 2–12 weeks</td></tr>
+            <tr><td data-label="Route">MSF field nurse</td><td data-label="Who can apply">Licensed nurses with 2–3+ years of relevant experience and supervision skills</td><td data-label="What you receive">Salary or monthly indemnity, travel, accommodation, insurance</td><td data-label="Typical length">9–12 month first missions</td></tr>
+            <tr><td data-label="Route">UN Volunteers health assignment</td><td data-label="Who can apply">Experience level set per advert, from associate to expert</td><td data-label="What you receive">Monthly living allowance, insurance, lump sums — no salary</td><td data-label="Typical length">1–48 months</td></tr>
+            <tr><td data-label="Route">Peace Corps health Volunteer</td><td data-label="Who can apply">US citizens aged 18+, medically and legally cleared</td><td data-label="What you receive">Housing, living allowance, medical and dental care, travel</td><td data-label="Typical length">About 27 months incl. training</td></tr>
+            <tr><td data-label="Route">WHO staff / consultant</td><td data-label="Who can apply">Experienced health professionals; per-vacancy requirements</td><td data-label="What you receive">Paid contract</td><td data-label="Typical length">Per contract</td></tr>
+            <tr><td data-label="Route">Commercial placement companies</td><td data-label="Who can apply">Almost anyone who pays</td><td data-label="What you receive">A placement you fund yourself; quality varies widely</td><td data-label="Typical length">Often 2–12 weeks</td></tr>
           </tbody>
         </table>
         <p>Commercial programmes are not automatically scams, but judge them as a purchase, not a job. Ask exactly what the fee covers, who supervises you clinically, whether you are legally allowed to practise nursing in the host country, what insurance is included, and how much of your fee reaches the host clinic. A short, well-supervised observational placement can help a student; it is not humanitarian nursing, and it should never involve unlicensed clinical work on patients who cannot consent to being practised on.</p>

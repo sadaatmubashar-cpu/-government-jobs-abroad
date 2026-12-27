@@ -215,7 +215,7 @@ footer strong{color:var(--ink)}
 
 /* === Mobile menu + responsive hardening === */
 body{overflow-x:hidden;overflow-x:clip}
-img,svg,video,iframe{max-width:100%}
+img,svg,video,iframe{max-width:100%;height:auto}
 a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
 .nav-toggle{display:none;align-items:center;gap:9px;margin-left:auto;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;min-width:48px;min-height:48px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700;color:var(--navy)}
 .nav-toggle-bars{display:inline-flex;flex-direction:column;gap:5px;flex:none}
@@ -256,6 +256,28 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
   .blog-nav .btn{flex:1 1 100%}
   .crumbs{font-size:.86rem}
   .btn{max-width:100%}
+}
+
+/* === Article images + tables — mobile fix (27 Dec 2026) === */
+.blog-article figure{margin:20px 0}
+.blog-article figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.blog-article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95rem}
+.blog-article caption{text-align:left;padding:0 0 8px;font-size:.88rem;color:var(--muted)}
+.blog-article th,.blog-article td{padding:11px 13px;text-align:left;vertical-align:top;border:1px solid var(--line)}
+.blog-article thead th{background:var(--bg);color:var(--navy);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.blog-article tbody th{color:var(--navy)}
+@media (max-width:640px){
+  .blog-article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .blog-article th,.blog-article td{min-width:150px}
+  .blog-article th:first-child,.blog-article td:first-child{min-width:120px}
+  .blog-article table:has(td[data-label]){display:block;overflow:visible;border-collapse:separate}
+  .blog-article table:has(td[data-label]) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .blog-article table:has(td[data-label]) tbody,.blog-article table:has(td[data-label]) tr{display:block}
+  .blog-article table:has(td[data-label]) tr{border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin-bottom:12px;background:var(--surface)}
+  .blog-article table:has(td[data-label]) td{display:block;min-width:0;border:0;border-top:1px solid var(--line);padding:9px 0}
+  .blog-article table:has(td[data-label]) td:first-child{border-top:0;font-weight:700;color:var(--navy)}
+  .blog-article table:has(td[data-label]) td::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+  .blog-article table:has(td[data-label]) td:first-child::before{display:none}
 }
 </style>
 <script type="application/ld+json">
@@ -330,11 +352,11 @@ a,p,li,h1,h2,h3,h4,.crumbs{overflow-wrap:break-word}
         <table>
           <thead><tr><th>Destination</th><th>Registration body</th><th>Nursing exam</th><th>English test</th></tr></thead>
           <tbody>
-            <tr><td>UK</td><td>NMC</td><td>CBT, then OSCE in the UK</td><td>IELTS 7.0 / 6.5 writing, or OET B / C+ writing</td></tr>
-            <tr><td>Australia</td><td>AHPRA</td><td>NCLEX-RN and clinical exam</td><td>IELTS or OET at AHPRA level</td></tr>
-            <tr><td>USA</td><td>State board of nursing</td><td>NCLEX-RN</td><td>IELTS/OET for VisaScreen (CGFNS)</td></tr>
-            <tr><td>Canada</td><td>Provincial regulator</td><td>NCLEX-RN (most provinces)</td><td>IELTS or CELPIP/French test</td></tr>
-            <tr><td>Ireland / Germany</td><td>National regulator</td><td>Recognition of qualification</td><td>Local language, roughly B1–B2</td></tr>
+            <tr><td data-label="Destination">UK</td><td data-label="Registration body">NMC</td><td data-label="Nursing exam">CBT, then OSCE in the UK</td><td data-label="English test">IELTS 7.0 / 6.5 writing, or OET B / C+ writing</td></tr>
+            <tr><td data-label="Destination">Australia</td><td data-label="Registration body">AHPRA</td><td data-label="Nursing exam">NCLEX-RN and clinical exam</td><td data-label="English test">IELTS or OET at AHPRA level</td></tr>
+            <tr><td data-label="Destination">USA</td><td data-label="Registration body">State board of nursing</td><td data-label="Nursing exam">NCLEX-RN</td><td data-label="English test">IELTS/OET for VisaScreen (CGFNS)</td></tr>
+            <tr><td data-label="Destination">Canada</td><td data-label="Registration body">Provincial regulator</td><td data-label="Nursing exam">NCLEX-RN (most provinces)</td><td data-label="English test">IELTS or CELPIP/French test</td></tr>
+            <tr><td data-label="Destination">Ireland / Germany</td><td data-label="Registration body">National regulator</td><td data-label="Nursing exam">Recognition of qualification</td><td data-label="English test">Local language, roughly B1–B2</td></tr>
           </tbody>
         </table>
 

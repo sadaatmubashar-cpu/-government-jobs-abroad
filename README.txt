@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v97
+========================================
+Pack version: v97 (27 December 2026) — replaces v96. Mobile display fix (user screenshots 27 Dec): article images no longer stretch on mobile (img height:auto added site-wide; figure images full-width with rounded border); article tables now styled with borders/padding and scroll sideways on mobile instead of squeezing word-by-word; homepage comparison-table caption now full-width on mobile. CSS-only change — USA feed, UK/Europe section, sitemap (26 URLs), dates unchanged.
+
 Government Jobs Abroad — Upload Pack v96
 ========================================
 Pack version: v96 (27 December 2026) — replaces v95. UK & Europe jobs refresh: NHS top-5 all posted 26 Dec 2026 (2 Akari Care Registered Nurse + 3 Barchester RGN roles); EURES top-5 = 1 France healthcare assistant posted 26 Dec + 4 France nurse/healthcare jobs posted 24 Dec; USA feed unchanged from v95; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-27; sitemap 26 URLs.
