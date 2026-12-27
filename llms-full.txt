@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 26 December 2026. Contact: support@toolmater.com.
+Last updated: 27 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Government Jobs in Europe: EURES Guide for Foreigners
+URL: https://jobs.toolmater.com/blog/government-jobs-in-europe/
+Government jobs in Europe fall into three groups with different citizenship rules. Permanent EU institution posts recruited through EPSO open competitions require citizenship of at least one EU Member State with full citizen rights, knowledge of at least two official EU languages, and the education and experience set in each notice of competition; dual nationals qualify through their EU citizenship, UK-only citizens are not eligible since Brexit, and residence or a work permit does not substitute for citizenship. National civil services set their own rules, and posts exercising state authority — police, courts, tax and customs, senior administration — are generally reserved for that country's citizens or EU/EEA citizens. The realistic route for non-EU workers is public-sector employment: public hospitals, universities, research institutes, municipal companies and government IT departments hire ordinary employees under normal immigration rules, typically an EU Blue Card for highly qualified roles or a national skilled-worker permit below that level. EURES (European Employment Services) is the free cooperation network of public employment services covering 31 countries — the 27 EU members plus Iceland, Liechtenstein, Norway and Switzerland — with a daily-updated vacancy database, living-and-working information per country, European Job Days, and around 900 advisers giving information, guidance and placement help. EURES exists to support free movement within the EEA and Switzerland, so non-EU citizens can search it to find real demand but still need a national work permit; some adverts accept only people already authorised to work in the EU. Regulated professions require qualification recognition and often a licence, and public-facing work usually needs the local language at B1 or B2, while English-only roles concentrate in IT, research and international teams. EURES, EPSO and national public employment services never charge jobseekers; a guaranteed government job or permit sold for a fee is a scam.
 
 ### Jobs in Germany for Foreigners: Blue Card & Chancenkarte
 URL: https://jobs.toolmater.com/blog/jobs-in-germany-for-foreigners/

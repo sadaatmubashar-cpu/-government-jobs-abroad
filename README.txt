@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v94
+========================================
+Pack version: v94 (27 December 2026) — replaces v93. New SEO article: Government Jobs in Europe: EURES Guide for Foreigners (slug government-jobs-in-europe; lead keyword 'government jobs europe'; 2009 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 25 -> 26 URLs, llms.txt/llms-full.txt updated (header Last updated 27 December 2026; USA/UK feed intro dates stay 26 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v93; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v93
 ========================================
 Pack version: v93 (26 December 2026) — replaces v92. UK & Europe jobs refresh: NHS top-5 led by 2 jobs posted 25 Dec 2026 (Salaried GP, Registered Nurse) + 3 posted 24 Dec; EURES top-5 led by 1 France healthcare assistant posted 26 Dec + 3 France nurse/healthcare jobs posted 24 Dec + 1 France 22 Dec; USA feed unchanged from v92; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-26; sitemap 25 URLs.
