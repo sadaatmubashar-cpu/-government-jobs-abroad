@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v98
+========================================
+Pack version: v98 (27 December 2026) — replaces v97. Three pictures per article (user rule 27 Dec): 44 new photorealistic 1200x675 images added across all 18 articles (10 articles went 1→3 pictures, 8 older articles 0→3), spread intro/middle/before-FAQ with descriptive alt text; og:image updated on the 8 articles that previously used the default. FAQ already ended every article — unchanged. USA feed, UK/Europe section, sitemap (26 URLs) unchanged.
+
 Government Jobs Abroad — Upload Pack v97
 ========================================
 Pack version: v97 (27 December 2026) — replaces v96. Mobile display fix (user screenshots 27 Dec): article images no longer stretch on mobile (img height:auto added site-wide; figure images full-width with rounded border); article tables now styled with borders/padding and scroll sideways on mobile instead of squeezing word-by-word; homepage comparison-table caption now full-width on mobile. CSS-only change — USA feed, UK/Europe section, sitemap (26 URLs), dates unchanged.
