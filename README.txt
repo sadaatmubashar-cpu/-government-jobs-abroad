@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v95
+========================================
+Pack version: v95 (27 December 2026) — replaces v94. USAJOBS feed refresh: 10 jobs posted 23–26 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v94; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-27; sitemap 26 URLs.
+
 Government Jobs Abroad — Upload Pack v94
 ========================================
 Pack version: v94 (27 December 2026) — replaces v93. New SEO article: Government Jobs in Europe: EURES Guide for Foreigners (slug government-jobs-in-europe; lead keyword 'government jobs europe'; 2009 words incl. FAQ; 6 FAQs with FAQPage schema; new article image with exact alt text); blog index card added first, sitemap 25 -> 26 URLs, llms.txt/llms-full.txt updated (header Last updated 27 December 2026; USA/UK feed intro dates stay 26 December 2026 — feeds unchanged). USA feed and UK/Europe section unchanged from v93; homepage untouched (Latest guides preview not changed).

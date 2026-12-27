@@ -1,74 +1,74 @@
 {
- "jobs": [
-  {
-   "agency": "Deputy Assistant Secretary for Information and Technology",
-   "closingDate": "2026-12-29",
-   "location": "San Juan, Puerto Rico",
-   "title": "Supervisory IT Specialist",
-   "url": "https://www.usajobs.gov/job/897930000"
-  },
-  {
-   "agency": "National Park Service",
-   "closingDate": "2027-01-06",
-   "location": "Yosemite National Park, California",
-   "title": "Administrative Support Assistant (OA)",
-   "url": "https://www.usajobs.gov/job/897902600"
-  },
-  {
-   "agency": "Veterans Health Administration",
-   "closingDate": "2027-01-11",
-   "location": "Oklahoma City, Oklahoma",
-   "title": "Nurse Manager/Registered Nurse",
-   "url": "https://www.usajobs.gov/job/897885000"
-  },
-  {
-   "agency": "Veterans Health Administration",
-   "closingDate": "2026-12-28",
-   "location": "Buffalo, New York",
-   "title": "Nurse",
-   "url": "https://www.usajobs.gov/job/897885400"
-  },
-  {
-   "agency": "Commander, Navy Installations Command",
-   "closingDate": "2027-01-20",
-   "location": "Lemoore, California",
-   "title": "MWR Administrative Assistant",
-   "url": "https://www.usajobs.gov/job/897871800"
-  },
-  {
-   "agency": "Deputy Assistant Secretary for Information and Technology",
-   "closingDate": "2026-12-28",
-   "location": "Location Negotiable After Selection",
-   "title": "IT Specialist (System Analyst)",
-   "url": "https://www.usajobs.gov/job/897826100"
-  },
-  {
-   "agency": "Architect of the Capitol",
-   "closingDate": "2027-01-13",
-   "location": "Washington, District of Columbia",
-   "title": "Electrical Engineer",
-   "url": "https://www.usajobs.gov/job/897817200"
-  },
-  {
-   "agency": "Transportation Security Administration",
-   "closingDate": "2027-01-21",
-   "location": "Watertown, South Dakota",
-   "title": "Transportation Security Officer",
-   "url": "https://www.usajobs.gov/job/871982100"
-  },
-  {
-   "agency": "Transportation Security Administration",
-   "closingDate": "2027-01-21",
-   "location": "Pasco, Washington",
-   "title": "Transportation Security Officer",
-   "url": "https://www.usajobs.gov/job/871536900"
-  },
-  {
-   "agency": "Transportation Security Administration",
-   "closingDate": "2027-01-21",
-   "location": "East Wenatchee, Washington",
-   "title": "Transportation Security Officer",
-   "url": "https://www.usajobs.gov/job/871534800"
-  }
- ]
+  "jobs": [
+    {
+      "agency": "Immediate Office of the Chief of Naval Operations",
+      "closingDate": "2026-12-31",
+      "location": "Washington Navy Yard, District of Columbia",
+      "title": "SUPERVISORY INFORMATION TECHNOLOGY (IT) SPECIALIST",
+      "url": "https://www.usajobs.gov/job/897597500"
+    },
+    {
+      "agency": "Deputy Assistant Secretary for Information and Technology",
+      "closingDate": "2026-12-29",
+      "location": "San Juan, Puerto Rico",
+      "title": "Supervisory IT Specialist",
+      "url": "https://www.usajobs.gov/job/897930000"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-21",
+      "location": "East Wenatchee, Washington",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871534800"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-21",
+      "location": "Pasco, Washington",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871536900"
+    },
+    {
+      "agency": "Transportation Security Administration",
+      "closingDate": "2027-01-21",
+      "location": "Watertown, South Dakota",
+      "title": "Transportation Security Officer",
+      "url": "https://www.usajobs.gov/job/871982100"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-11",
+      "location": "Oklahoma City, Oklahoma",
+      "title": "Nurse Manager/Registered Nurse",
+      "url": "https://www.usajobs.gov/job/897885000"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2026-12-31",
+      "location": "San Antonio, Texas",
+      "title": "Vocational Nurse",
+      "url": "https://www.usajobs.gov/job/897616400"
+    },
+    {
+      "agency": "U.S. Army Reserve Command",
+      "closingDate": "2027-01-04",
+      "location": "Denver, Colorado",
+      "title": "Unit Administrative Technician",
+      "url": "https://www.usajobs.gov/job/897466400"
+    },
+    {
+      "agency": "Commander, Navy Installations Command",
+      "closingDate": "2027-01-20",
+      "location": "Lemoore, California",
+      "title": "MWR Administrative Assistant",
+      "url": "https://www.usajobs.gov/job/897871800"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2027-01-05",
+      "location": "New Orleans, Louisiana",
+      "title": "Civil Engineer",
+      "url": "https://www.usajobs.gov/job/897743500"
+    }
+  ]
 }
