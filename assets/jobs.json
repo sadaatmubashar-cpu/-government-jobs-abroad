@@ -44,17 +44,10 @@
     },
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2026-12-31",
-      "location": "San Antonio, Texas",
-      "title": "Vocational Nurse",
-      "url": "https://www.usajobs.gov/job/897616400"
-    },
-    {
-      "agency": "U.S. Army Reserve Command",
       "closingDate": "2027-01-04",
-      "location": "Denver, Colorado",
-      "title": "Unit Administrative Technician",
-      "url": "https://www.usajobs.gov/job/897466400"
+      "location": "Willoughby, Ohio",
+      "title": "Nurse",
+      "url": "https://www.usajobs.gov/job/897801400"
     },
     {
       "agency": "Commander, Navy Installations Command",
@@ -64,11 +57,18 @@
       "url": "https://www.usajobs.gov/job/897871800"
     },
     {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-05",
-      "location": "New Orleans, Louisiana",
-      "title": "Civil Engineer",
-      "url": "https://www.usajobs.gov/job/897743500"
+      "agency": "National Park Service",
+      "closingDate": "2027-01-06",
+      "location": "Yosemite National Park, California",
+      "title": "Administrative Support Assistant (OA)",
+      "url": "https://www.usajobs.gov/job/897902600"
+    },
+    {
+      "agency": "Architect of the Capitol",
+      "closingDate": "2027-01-13",
+      "location": "Washington, District of Columbia",
+      "title": "Electrical Engineer",
+      "url": "https://www.usajobs.gov/job/897817200"
     }
   ]
 }

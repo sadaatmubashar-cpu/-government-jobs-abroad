@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v100
+==========================================
+Pack version: v100 (28 December 2026) — replaces v99. USAJOBS feed refresh: 10 jobs posted 23–26 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v99; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-28; sitemap 26 URLs.
+
 Government Jobs Abroad — Upload Pack v99
 ========================================
 Pack version: v99 (27 December 2026) — replaces v98. On-page SEO audit fixes (SBMM audit 27 Dec: SEO 97, On-Page 94, Technical 100, 0 errors): homepage meta description shortened 156→138 chars (pixel-width warning); repeated USAJOBS pathway-card note varied per pathway (repeated-blocks warning; daily feed cards keep the standard note); homepage Blog schema now uses each article's own image with dateModified 2026-12-27; article modified dates bumped to 2026-12-27 (3-pictures change); footer link tap targets raised to 36px. GA not added (tracking decision pending with user); hreflang not needed (single-language site). USA feed, UK/Europe section, sitemap (26 URLs) unchanged.
