@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v104
+==========================================
+Pack version: v104 (29 December 2026) — replaces v103. UK & Europe jobs refresh: NHS top-5 = 2 new nurse jobs posted 28 Dec 2026 (Avery Healthcare Bagshot; Barchester Swindon) + 3 nurse jobs posted 26 Dec; EURES top-5 unchanged (newest 26 Dec, then 24 Dec; today's new EURES finds were older creations surfaced by bulk refresh and did not enter the top-5); USA feed unchanged from v103; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-29; sitemap 27 URLs.
+
 Government Jobs Abroad — Upload Pack v103
 ==========================================
 Pack version: v103 (29 December 2026) — replaces v102. USAJOBS feed refresh: 10 jobs posted 23–28 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v102; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-29; sitemap 27 URLs.
