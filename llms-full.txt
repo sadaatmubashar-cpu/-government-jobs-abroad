@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 28 December 2026. Contact: support@toolmater.com.
+Last updated: 29 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### POEA Jobs Abroad: DMW Guide for Filipino Workers 2026
+URL: https://jobs.toolmater.com/blog/poea-jobs-abroad/
+POEA jobs abroad are now processed by the Department of Migrant Workers (DMW): Republic Act No. 11641 created the DMW and transferred the powers and functions of the Philippine Overseas Employment Administration (POEA) to it, so agency licensing, approved job orders and overseas Filipino worker documentation sit with the DMW and the only official website is dmw.gov.ph. Old POEA licences, lists and screenshots prove nothing about current status. Two official checks must both pass before applying or paying: first, the recruitment agency appears in the DMW Licensed Recruitment Agencies directory under its exact legal name with a valid, active licence (suspended, cancelled, expired or delisted agencies may not recruit, and SEC registration, DTI business name or a mayor's permit is not a substitute); second, the specific position, foreign employer or principal and destination country appear in the DMW Approved Job Orders list under that same agency, with the agency confirming the vacancy is still open. The legal route runs: verifiable opening, the two checks, an approved contract matching the job order, only legitimate receipted charges, official documentation including medical and pre-departure steps and DMW clearance, and departure through the legal channel — never on a tourist visa to work. POEA nursing jobs abroad need both the Philippine gate and the destination gate (professional registration such as UK NMC plus a work visa). Fees are regulated: government-to-government hiring and some programmes restrict or ban worker-paid placement fees, permitted land-based fees are capped and must be receipted, and demands for cash to personal accounts, e-wallets or chat apps, or payment before a verified job order and contract exist, are red flags. Illegal recruitment — unlicensed recruiters, excessive fees, false promises, contract substitution, tourist-visa deployment, guaranteed slots sold through social media — is reported to the DMW Migrant Workers Protection Bureau through dmw.gov.ph, keeping screenshots, names and receipts as evidence.
 
 ### Government Jobs in Europe: EURES Guide for Foreigners
 URL: https://jobs.toolmater.com/blog/government-jobs-in-europe/

@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v102
+==========================================
+Pack version: v102 (29 December 2026) — replaces v101. New SEO article: POEA Jobs Abroad: DMW Guide for Filipino Workers 2026 (slug poea-jobs-abroad; lead keywords 'poea work abroad' / 'work abroad poea'; 1983 words incl. FAQ; 6 FAQs with FAQPage schema as last section; 3 article pictures with exact alt text); blog index card added first, sitemap 26 -> 27 URLs, llms.txt/llms-full.txt updated (Last updated 29 December 2026). USA feed and UK/Europe section unchanged from v101; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v101
 ==========================================
 Pack version: v101 (28 December 2026) — replaces v100. UK & Europe jobs refresh: NHS top-5 unchanged (all posted 26 Dec 2026, no new genuine NHS jobs today); EURES top-5 = 1 France healthcare assistant posted 26 Dec + Slovakia GERIA caregivers/assistants posted 24 Dec (new) + 3 France nurse/healthcare jobs posted 24 Dec; USA feed unchanged from v100; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-28; sitemap 26 URLs.
