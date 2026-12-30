@@ -1,25 +1,53 @@
 {
   "jobs": [
     {
-      "agency": "Bonneville Power Administration",
+      "agency": "Food and Drug Administration",
+      "closingDate": "2027-01-11",
+      "location": "Silver Spring, Maryland",
+      "title": "Information Technology Specialist",
+      "url": "https://www.usajobs.gov/job/898147500"
+    },
+    {
+      "agency": "Veterans Health Administration",
       "closingDate": "2027-01-06",
-      "location": "Vancouver, Washington",
-      "title": "Electrical Engineer",
-      "url": "https://www.usajobs.gov/job/898026700"
+      "location": "Columbia, Missouri",
+      "title": "Registered Nurse - Assistant Nurse Manager",
+      "url": "https://www.usajobs.gov/job/898116700"
+    },
+    {
+      "agency": "Department of the Air Force Headquarters",
+      "closingDate": "2027-12-28",
+      "location": "Multiple Locations",
+      "title": "Information Technology Specialist (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/898084500"
+    },
+    {
+      "agency": "U.S. Army Corps of Engineers",
+      "closingDate": "2027-01-07",
+      "location": "Norfolk, Virginia",
+      "title": "SUPERVISORY INTERDISCIPLINARY (GENERAL ENGINEER)",
+      "url": "https://www.usajobs.gov/job/898067700"
     },
     {
       "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-04",
-      "location": "Martinsburg, West Virginia",
-      "title": "Registered Nurse- Informaticist",
-      "url": "https://www.usajobs.gov/job/898003100"
+      "closingDate": "2027-01-07",
+      "location": "Nashville, Tennessee",
+      "title": "Registered Nurse (Endoscopy)",
+      "url": "https://www.usajobs.gov/job/898066300"
     },
     {
-      "agency": "Veterans Health Administration",
+      "agency": "U.S. Army Reserve Command",
+      "closingDate": "2027-01-05",
+      "location": "Bowling Green, Virginia",
+      "title": "Maintenance Administrative and Supply Technician",
+      "url": "https://www.usajobs.gov/job/897993300"
+    },
+    {
+      "agency": "United States Army Installation Management Command",
       "closingDate": "2027-01-04",
-      "location": "North Chicago, Illinois",
-      "title": "Registered Nurse",
-      "url": "https://www.usajobs.gov/job/897977500"
+      "location": "Fort Riley, Kansas",
+      "title": "Administrative Support Assistant (CYS) (Developmental) NF-02/03",
+      "url": "https://www.usajobs.gov/job/898030600"
     },
     {
       "agency": "Transportation Security Administration",
@@ -41,34 +69,6 @@
       "location": "McCook, Nebraska",
       "title": "Transportation Security Officer",
       "url": "https://www.usajobs.gov/job/871047800"
-    },
-    {
-      "agency": "Export-Import Bank of the United States",
-      "closingDate": "2027-01-11",
-      "location": "Washington, District of Columbia",
-      "title": "IT Project Manager",
-      "url": "https://www.usajobs.gov/job/897631600"
-    },
-    {
-      "agency": "Commander, Navy Installations Command",
-      "closingDate": "2027-01-11",
-      "location": "Multiple Locations",
-      "title": "Information Technology Specialist",
-      "url": "https://www.usajobs.gov/job/897252800"
-    },
-    {
-      "agency": "National Park Service",
-      "closingDate": "2027-01-06",
-      "location": "Yosemite National Park, California",
-      "title": "Administrative Support Assistant (OA)",
-      "url": "https://www.usajobs.gov/job/897902600"
-    },
-    {
-      "agency": "Commander, Navy Installations Command",
-      "closingDate": "2027-01-20",
-      "location": "Lemoore, California",
-      "title": "MWR Administrative Assistant",
-      "url": "https://www.usajobs.gov/job/897871800"
     }
   ]
 }
