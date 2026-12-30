@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v106
+==========================================
+Pack version: v106 (30 December 2026) — replaces v105. UK & Europe jobs refresh: NHS top-5 = 5 jobs posted 30 Dec 2026 (Registered Nurse Nights Knowle; Registered Nurse Blackwater; Registered Nurse Bank Birmingham; Emergency Clinical Practitioner Band 7 Trowbridge; General Practitioner London); EURES top-5 unchanged (newest 26 Dec, then 24 Dec; today's new EURES find was an older creation surfaced by bulk refresh and did not enter the top-5); USA feed unchanged from v105; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-30; sitemap 27 URLs.
+
 Government Jobs Abroad — Upload Pack v105
 ==========================================
 Pack version: v105 (30 December 2026) — replaces v104. USAJOBS feed refresh: 10 jobs posted 28–29 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v104; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-30; sitemap 27 URLs.
