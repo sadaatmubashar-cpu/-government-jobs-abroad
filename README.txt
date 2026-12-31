@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v110
+==========================================
+Pack version: v110 (31 December 2026) — replaces v109. Sage audit fixes (homepage only): skip-to-content link (hidden until keyboard focus), sitemap link in head, early short-answer paragraph, 3 question headings with 40-60 word answers in quick-answer section, heading IDs on 13 main H2s, FAQ answers div->p, checker form select name attributes, schema completeness (author/founder sameAs real profiles, @id references, primaryImageOfPage, BreadcrumbList, speakable selector fix); USA + UK/Europe feeds byte-identical to v109; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
+
 Government Jobs Abroad — Upload Pack v109
 ==========================================
 Pack version: v109 (31 December 2026) — replaces v108. UK & Europe jobs refresh: NHS top-5 = 5 jobs posted 30 Dec 2026 (Practice Nurse Gateshead; Emergency Nurse Practitioner Bury; Registered Nurse Nights Knowle; Registered Nurse Blackwater; GP Salaried Role Cheltenham); EURES top-5 unchanged (newest 26 Dec, then 24 Dec; today's new EURES find was an older creation surfaced by bulk refresh and did not enter the top-5); USA feed unchanged from v108; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
