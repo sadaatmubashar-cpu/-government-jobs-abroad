@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v107
+==========================================
+Pack version: v107 (31 December 2026) — replaces v106. New SEO article: IELTS for Nursing Jobs Abroad: Minimum Scores by Country (slug ielts-requirements-nursing-jobs-abroad; lead keyword 'minimum ielts for healthcare jobs abroad'; 2245 words incl. FAQ; 6 FAQs with FAQPage schema as last section; 3 article pictures with exact alt text); blog index card added first, sitemap 27 -> 28 URLs, llms.txt/llms-full.txt updated (Last updated 31 December 2026). USA feed and UK/Europe section unchanged from v106; homepage untouched (Latest guides preview not changed).
+
 Government Jobs Abroad — Upload Pack v106
 ==========================================
 Pack version: v106 (30 December 2026) — replaces v105. UK & Europe jobs refresh: NHS top-5 = 5 jobs posted 30 Dec 2026 (Registered Nurse Nights Knowle; Registered Nurse Blackwater; Registered Nurse Bank Birmingham; Emergency Clinical Practitioner Band 7 Trowbridge; General Practitioner London); EURES top-5 unchanged (newest 26 Dec, then 24 Dec; today's new EURES find was an older creation surfaced by bulk refresh and did not enter the top-5); USA feed unchanged from v105; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-30; sitemap 27 URLs.

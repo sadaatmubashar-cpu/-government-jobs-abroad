@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 30 December 2026. Contact: support@toolmater.com.
+Last updated: 31 December 2026. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -108,6 +108,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### IELTS for Nursing Jobs Abroad: Minimum Scores by Country
+URL: https://jobs.toolmater.com/blog/ielts-requirements-nursing-jobs-abroad/
+The minimum IELTS for healthcare jobs abroad for registered nurses is IELTS Academic overall 7.0 in most English-speaking destinations, with component scores deciding pass or fail. United Kingdom: the Nursing and Midwifery Council (NMC) requires 7.0 in listening, reading and speaking and 6.5 in writing, or OET (Nursing) grade B in listening, reading and speaking and C+ in writing; scores must be achieved within two years of the NMC considering the complete application, and two sittings of the same test may be combined with floors (IELTS no component below 6.5, writing not below 6.0, in either sitting). Australia: the Nursing and Midwifery Board through Ahpra requires overall 7.0 with 7.0 in listening, reading and speaking and 6.5 in writing; five tests are accepted (IELTS Academic, OET, PTE Academic, TOEFL iBT, Cambridge), sat at approved test centres, from one sitting or a maximum of two sittings within 12 months with each sitting meeting the overall minimum and no component below 6.5; migration English requirements are separate. Canada: provincial regulators set the rules and language results go to the province, not NNAS (since October 2022); large regulators such as Ontario, British Columbia and Alberta require IELTS Academic overall 7.0 with 7.0 in listening and speaking and 6.5 in reading and writing, or CELBAN (listening 9, speaking 8, reading 8, writing 7); accepted tests and one-sitting rules vary by province, Quebec requires French, and immigration tests (IELTS General Training, CELPIP-General, PTE Core) are a separate gate. United States: the VisaScreen certificate from TruMerit (formerly CGFNS) requires IELTS Academic 6.5 overall with 7.0 in speaking for registered nurses; state boards may add their own requirements, and most US federal jobs require US citizenship, so the realistic route is a sponsoring hospital employer. Germany does not accept IELTS or OET for nurses: recognition requires German at B2 level (accepted B2 certificate or specialist nursing language examination in some states), though a recognition partnership can start with A2. IELTS Academic is the required module; General Training is not accepted for UK or Australia nurse registration. Results are generally valid for two years, so the test should be timed to registration submission, not to the start of preparation.
 
 ### POEA Jobs Abroad: DMW Guide for Filipino Workers 2026
 URL: https://jobs.toolmater.com/blog/poea-jobs-abroad/
