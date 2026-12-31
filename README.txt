@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v109
+==========================================
+Pack version: v109 (31 December 2026) — replaces v108. UK & Europe jobs refresh: NHS top-5 = 5 jobs posted 30 Dec 2026 (Practice Nurse Gateshead; Emergency Nurse Practitioner Bury; Registered Nurse Nights Knowle; Registered Nurse Blackwater; GP Salaried Role Cheltenham); EURES top-5 unchanged (newest 26 Dec, then 24 Dec; today's new EURES find was an older creation surfaced by bulk refresh and did not enter the top-5); USA feed unchanged from v108; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
+
 Government Jobs Abroad — Upload Pack v108
 ==========================================
 Pack version: v108 (31 December 2026) — replaces v107. USAJOBS feed refresh: 10 jobs posted 28–30 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v107; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
