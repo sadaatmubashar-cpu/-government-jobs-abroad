@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v108
+==========================================
+Pack version: v108 (31 December 2026) — replaces v107. USAJOBS feed refresh: 10 jobs posted 28–30 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v107; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
+
 Government Jobs Abroad — Upload Pack v107
 ==========================================
 Pack version: v107 (31 December 2026) — replaces v106. New SEO article: IELTS for Nursing Jobs Abroad: Minimum Scores by Country (slug ielts-requirements-nursing-jobs-abroad; lead keyword 'minimum ielts for healthcare jobs abroad'; 2245 words incl. FAQ; 6 FAQs with FAQPage schema as last section; 3 article pictures with exact alt text); blog index card added first, sitemap 27 -> 28 URLs, llms.txt/llms-full.txt updated (Last updated 31 December 2026). USA feed and UK/Europe section unchanged from v106; homepage untouched (Latest guides preview not changed).

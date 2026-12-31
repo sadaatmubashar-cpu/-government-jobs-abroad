@@ -1,53 +1,53 @@
 {
   "jobs": [
     {
-      "agency": "Food and Drug Administration",
+      "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-08",
+      "location": "Marion, Illinois",
+      "title": "Nurse",
+      "url": "https://www.usajobs.gov/job/898328300"
+    },
+    {
+      "agency": "Veterans Health Administration",
       "closingDate": "2027-01-11",
+      "location": "Newington, Connecticut",
+      "title": "Registered Nurse- Nurse Manager (CITC)",
+      "url": "https://www.usajobs.gov/job/898275600"
+    },
+    {
+      "agency": "Joint Activities",
+      "closingDate": "2027-01-12",
+      "location": "Stuttgart, Germany",
+      "title": "IT Specialist (PLCYPLN/SYSANALYSIS)",
+      "url": "https://www.usajobs.gov/job/898190100"
+    },
+    {
+      "agency": "National Oceanic and Atmospheric Administration",
+      "closingDate": "2027-01-05",
       "location": "Silver Spring, Maryland",
-      "title": "Information Technology Specialist",
-      "url": "https://www.usajobs.gov/job/898147500"
+      "title": "IT Specialist (SystemAnalysis/AppSoftWare)",
+      "url": "https://www.usajobs.gov/job/898152200"
     },
     {
       "agency": "Veterans Health Administration",
       "closingDate": "2027-01-06",
-      "location": "Columbia, Missouri",
-      "title": "Registered Nurse - Assistant Nurse Manager",
-      "url": "https://www.usajobs.gov/job/898116700"
+      "location": "Murfreesboro, Tennessee",
+      "title": "Administrative Officer - Nursing Services",
+      "url": "https://www.usajobs.gov/job/898068600"
     },
     {
-      "agency": "Department of the Air Force Headquarters",
-      "closingDate": "2027-12-28",
-      "location": "Multiple Locations",
-      "title": "Information Technology Specialist (INFOSEC)",
-      "url": "https://www.usajobs.gov/job/898084500"
+      "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-08",
+      "location": "Sheridan, Wyoming",
+      "title": "Administrative Support Assistant",
+      "url": "https://www.usajobs.gov/job/898218600"
     },
     {
       "agency": "U.S. Army Corps of Engineers",
       "closingDate": "2027-01-07",
-      "location": "Norfolk, Virginia",
-      "title": "SUPERVISORY INTERDISCIPLINARY (GENERAL ENGINEER)",
-      "url": "https://www.usajobs.gov/job/898067700"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-07",
-      "location": "Nashville, Tennessee",
-      "title": "Registered Nurse (Endoscopy)",
-      "url": "https://www.usajobs.gov/job/898066300"
-    },
-    {
-      "agency": "U.S. Army Reserve Command",
-      "closingDate": "2027-01-05",
-      "location": "Bowling Green, Virginia",
-      "title": "Maintenance Administrative and Supply Technician",
-      "url": "https://www.usajobs.gov/job/897993300"
-    },
-    {
-      "agency": "United States Army Installation Management Command",
-      "closingDate": "2027-01-04",
-      "location": "Fort Riley, Kansas",
-      "title": "Administrative Support Assistant (CYS) (Developmental) NF-02/03",
-      "url": "https://www.usajobs.gov/job/898030600"
+      "location": "New York, New York",
+      "title": "INTERDISCIPLINARY BIOLOGIST/ENVIRONMENTAL ENGINEER/PHYSICAL SCIENTIST/GEOLOGIST/OCEANOGRAPHER",
+      "url": "https://www.usajobs.gov/job/898216000"
     },
     {
       "agency": "Transportation Security Administration",
