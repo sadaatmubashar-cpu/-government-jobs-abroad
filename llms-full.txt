@@ -39,6 +39,8 @@ Key numbers: 18 job pathways; 8 official government portals; 4 destinations; 31 
 - FAQ (https://jobs.toolmater.com/#faq): six direct questions and answers, reproduced below.
 - About Us (https://jobs.toolmater.com/about/): what the site is, what it covers, and what it is not.
 - Contact (https://jobs.toolmater.com/contact/): how to reach the site by email.
+- Privacy Policy (https://jobs.toolmater.com/privacy/): no analytics or tracking cookies at present; no applications or CVs collected; email used only to reply.
+- Terms of Use (https://jobs.toolmater.com/terms/): independent guide only; no job, visa, or sponsorship guaranteed or sold; verify everything on the official portal.
 
 ## Latest USA jobs — the current USAJOBS snapshot
 

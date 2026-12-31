@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v111
+==========================================
+Pack version: v111 (31 December 2026) — replaces v110. Added real Privacy Policy (/privacy/) and Terms of Use (/terms/) pages (Sage audit item, user approved 31 Dec 2026): honest content — no analytics/tracking cookies at present, no applications/CVs collected, email only to reply; guide-only terms, no job/visa/sponsorship guaranteed or sold. Footer Privacy/Terms links on all 30 HTML pages; sitemap 28 -> 30 URLs; llms.txt/llms-full.txt page lists updated; USA + UK/Europe feeds byte-identical to v110; homepage content unchanged except footer links, dateModified stays 2026-12-31.
+
 Government Jobs Abroad — Upload Pack v110
 ==========================================
 Pack version: v110 (31 December 2026) — replaces v109. Sage audit fixes (homepage only): skip-to-content link (hidden until keyboard focus), sitemap link in head, early short-answer paragraph, 3 question headings with 40-60 word answers in quick-answer section, heading IDs on 13 main H2s, FAQ answers div->p, checker form select name attributes, schema completeness (author/founder sameAs real profiles, @id references, primaryImageOfPage, BreadcrumbList, speakable selector fix); USA + UK/Europe feeds byte-identical to v109; homepage WebPage dateModified + sitemap homepage lastmod 2026-12-31; sitemap 28 URLs.
