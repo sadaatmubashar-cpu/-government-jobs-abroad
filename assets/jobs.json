@@ -2,17 +2,24 @@
   "jobs": [
     {
       "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-11",
+      "location": "Lyons, New Jersey",
+      "title": "Nurse Manager",
+      "url": "https://www.usajobs.gov/job/898424900"
+    },
+    {
+      "agency": "Veterans Health Administration",
       "closingDate": "2027-01-08",
       "location": "Marion, Illinois",
       "title": "Nurse",
       "url": "https://www.usajobs.gov/job/898328300"
     },
     {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-11",
-      "location": "Newington, Connecticut",
-      "title": "Registered Nurse- Nurse Manager (CITC)",
-      "url": "https://www.usajobs.gov/job/898275600"
+      "agency": "Bonneville Power Administration",
+      "closingDate": "2027-01-09",
+      "location": "Multiple Locations",
+      "title": "IT Specialist (INFOSEC)",
+      "url": "https://www.usajobs.gov/job/898303500"
     },
     {
       "agency": "Joint Activities",
@@ -22,32 +29,25 @@
       "url": "https://www.usajobs.gov/job/898190100"
     },
     {
-      "agency": "National Oceanic and Atmospheric Administration",
-      "closingDate": "2027-01-05",
-      "location": "Silver Spring, Maryland",
-      "title": "IT Specialist (SystemAnalysis/AppSoftWare)",
-      "url": "https://www.usajobs.gov/job/898152200"
-    },
-    {
       "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-06",
-      "location": "Murfreesboro, Tennessee",
-      "title": "Administrative Officer - Nursing Services",
-      "url": "https://www.usajobs.gov/job/898068600"
-    },
-    {
-      "agency": "Veterans Health Administration",
-      "closingDate": "2027-01-08",
-      "location": "Sheridan, Wyoming",
+      "closingDate": "2027-01-04",
+      "location": "Tucson, Arizona",
       "title": "Administrative Support Assistant",
-      "url": "https://www.usajobs.gov/job/898218600"
+      "url": "https://www.usajobs.gov/job/898348600"
     },
     {
-      "agency": "U.S. Army Corps of Engineers",
-      "closingDate": "2027-01-07",
-      "location": "New York, New York",
-      "title": "INTERDISCIPLINARY BIOLOGIST/ENVIRONMENTAL ENGINEER/PHYSICAL SCIENTIST/GEOLOGIST/OCEANOGRAPHER",
-      "url": "https://www.usajobs.gov/job/898216000"
+      "agency": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+      "closingDate": "2027-01-14",
+      "location": "Central Islip, New York",
+      "title": "Administrative Services Assistant (OA)",
+      "url": "https://www.usajobs.gov/job/898092700"
+    },
+    {
+      "agency": "Veterans Health Administration",
+      "closingDate": "2027-01-12",
+      "location": "Little Rock, Arkansas",
+      "title": "Biomedical Engineer",
+      "url": "https://www.usajobs.gov/job/898374000"
     },
     {
       "agency": "Transportation Security Administration",

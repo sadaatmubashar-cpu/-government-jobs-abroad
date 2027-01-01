@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v112
+==========================================
+Pack version: v112 (1 January 2027) — replaces v111. USAJOBS feed refresh: 10 jobs posted 28–31 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v111; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-01; sitemap 30 URLs.
+
 Government Jobs Abroad — Upload Pack v111
 ==========================================
 Pack version: v111 (31 December 2026) — replaces v110. Added real Privacy Policy (/privacy/) and Terms of Use (/terms/) pages (Sage audit item, user approved 31 Dec 2026): honest content — no analytics/tracking cookies at present, no applications/CVs collected, email only to reply; guide-only terms, no job/visa/sponsorship guaranteed or sold. Footer Privacy/Terms links on all 30 HTML pages; sitemap 28 -> 30 URLs; llms.txt/llms-full.txt page lists updated; USA + UK/Europe feeds byte-identical to v110; homepage content unchanged except footer links, dateModified stays 2026-12-31.
