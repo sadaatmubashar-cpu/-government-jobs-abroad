@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v113
+==========================================
+Pack version: v113 (1 January 2027) — replaces v112. UK & Europe jobs refresh: NHS top-5 = 5 nurse jobs posted 31 Dec 2026 (Endoscopy Staff Nurse + Endoscopy Senior Staff Nurse London; Registered Mental Health Nurse Newbury; Band 5 Staff Nurse-Endoscopy London; Clinical Nurse Children in Care Kirkby-in-Ashfield); EURES top-5 = 2 Slovak caregiver jobs created 31 Dec 2026 + 26 Dec France healthcare assistant + 24 Dec Slovakia caregivers + 24 Dec France operating theatre nurse; USA feed unchanged from v112; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-01; sitemap 30 URLs.
+
 Government Jobs Abroad — Upload Pack v112
 ==========================================
 Pack version: v112 (1 January 2027) — replaces v111. USAJOBS feed refresh: 10 jobs posted 28–31 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles); UK/Europe section unchanged from v111; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-01; sitemap 30 URLs.
