@@ -2,7 +2,7 @@
 
 Site: https://jobs.toolmater.com/
 Short version: https://jobs.toolmater.com/llms.txt
-Last updated: 1 January 2027. Contact: support@toolmater.com.
+Last updated: 2 January 2027. Contact: support@toolmater.com.
 
 Government Jobs Abroad is a free guide, written and edited by Hamid Aziz (site owner), that helps international workers find government and public-sector job routes in the USA, Canada, the United Kingdom and Europe. It organises 18 job pathways across the four destinations, explains each country's official government job portals, and links out to those portals only. The site takes no applications, charges no fee and publishes no fake listings — every route ends on an official government website, where applications are always free.
 
@@ -110,6 +110,10 @@ A: A work-and-residence permit for highly qualified non-EU workers, available in
 - Europe (https://jobs.toolmater.com/europe/): EURES employers across 31 countries, EPSO's EU-citizenship rule, the EU Blue Card, Germany's Opportunity Card (Chancenkarte) for job seekers, and Ireland's Critical Skills Employment Permit for shortage occupations.
 
 ## Blog articles — extended summaries
+
+### Nursing Jobs Abroad Without Experience: 2027 Guide
+URL: https://jobs.toolmater.com/blog/nursing-jobs-abroad-without-experience/
+Nursing jobs abroad without experience are possible in some countries and closed in others. United Kingdom: the NMC sets no minimum post-registration experience — qualify and register at home, meet IELTS Academic 7.0 listening/reading/speaking with 6.5 writing (or OET equivalent), pass CBT and OSCE, then find a licensed sponsor for the Health and Care Worker visa; employers may still ask for experience in adverts, and overseas care-worker recruitment closed 22 July 2025. United Arab Emirates: under the unified PQR rules a registered nurse with a nursing bachelor's degree of at least three years needs no experience (assistant nurse diploma of at least 18 months also none), but document verification, good standing, BLS and the emirate licensing exam (DHA Dubai, DOH Abu Dhabi, MOHAP northern emirates) still apply, and long practice gaps trigger refresher rules. Germany: no set years — state recognition of the qualification plus German at B2 for the full licence; recognition partnership can start lower. Saudi Arabia: SCFHS generally requires at least 1 year of experience for non-Saudis with stated exceptions to check. Qatar: DHP requires 2 years after registration for registered general nurses (3 years associate degree). Canada (provincial regulators) and USA (state boards, NCLEX, VisaScreen; most federal jobs need US citizenship) have no fresh-graduate shortcut. Student placements rarely count as post-registration experience; never pay for a guaranteed job or visa.
 
 ### IELTS for Nursing Jobs Abroad: Minimum Scores by Country
 URL: https://jobs.toolmater.com/blog/ielts-requirements-nursing-jobs-abroad/

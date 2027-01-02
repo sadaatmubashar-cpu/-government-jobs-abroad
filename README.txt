@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v114
+==========================================
+Pack version: v114 (2 January 2027) — replaces v113. New article: Nursing Jobs Abroad Without Experience: 2027 Guide (/blog/nursing-jobs-abroad-without-experience/, lead keyword "nursing jobs abroad without experience", 3 pictures, 6 FAQs); blog index card + schema added; sitemap 30 → 31 URLs; llms.txt + llms-full.txt updated; homepage, USA feed and UK/Europe section unchanged from v113.
+
 Government Jobs Abroad — Upload Pack v113
 ==========================================
 Pack version: v113 (1 January 2027) — replaces v112. UK & Europe jobs refresh: NHS top-5 = 5 nurse jobs posted 31 Dec 2026 (Endoscopy Staff Nurse + Endoscopy Senior Staff Nurse London; Registered Mental Health Nurse Newbury; Band 5 Staff Nurse-Endoscopy London; Clinical Nurse Children in Care Kirkby-in-Ashfield); EURES top-5 = 2 Slovak caregiver jobs created 31 Dec 2026 + 26 Dec France healthcare assistant + 24 Dec Slovakia caregivers + 24 Dec France operating theatre nurse; USA feed unchanged from v112; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-01; sitemap 30 URLs.
