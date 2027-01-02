@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v116
+==========================================
+Pack version: v116 (2 January 2027) — replaces v115. UK & Europe jobs refresh: NHS top-5 = 2 nurse + 3 doctor jobs posted 1 Jan 2027 (Mental Health Nurse + Registered Learning Disability Nurse Borehamwood; Salaried GP Oxford; Associate Specialist + Consultant Psychiatrist Redditch); EURES top-5 = 2 France jobs created 1 Jan 2027 (nurse + healthcare assistant, FRL03) + 2 Slovak caregivers 31 Dec + 26 Dec France healthcare assistant; USA feed unchanged from v115; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-02; sitemap 31 URLs.
+
 Government Jobs Abroad — Upload Pack v115
 ==========================================
 Pack version: v115 (2 January 2027) — replaces v114. USAJOBS feed refresh: 10 jobs posted 28–31 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles; no new 1–2 Jan postings in the 5-query fetch); UK/Europe section unchanged from v114; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-02; sitemap 31 URLs.
