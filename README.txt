@@ -1,3 +1,7 @@
+Government Jobs Abroad — Upload Pack v115
+==========================================
+Pack version: v115 (2 January 2027) — replaces v114. USAJOBS feed refresh: 10 jobs posted 28–31 Dec 2026 (3 Transportation Security Officer + 2 nurse + 2 IT + 2 admin + 1 engineer; 8 distinct titles; no new 1–2 Jan postings in the 5-query fetch); UK/Europe section unchanged from v114; font display=optional CLS fix carried over from v28; homepage WebPage dateModified + sitemap homepage lastmod 2027-01-02; sitemap 31 URLs.
+
 Government Jobs Abroad — Upload Pack v114
 ==========================================
 Pack version: v114 (2 January 2027) — replaces v113. New article: Nursing Jobs Abroad Without Experience: 2027 Guide (/blog/nursing-jobs-abroad-without-experience/, lead keyword "nursing jobs abroad without experience", 3 pictures, 6 FAQs); blog index card + schema added; sitemap 30 → 31 URLs; llms.txt + llms-full.txt updated; homepage, USA feed and UK/Europe section unchanged from v113.
